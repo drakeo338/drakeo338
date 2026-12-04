@@ -61,6 +61,7 @@
   "code-yeongyu/oh-my-openagent#9242": "Sandbox OMO_MEMORY_HOME in isolatedChildEnv",
   "code-yeongyu/oh-my-openagent#9674": "Ignore shards created before the test process started",
   "conorbronsdon/avoid-ai-writing#359": "Require a vague close for false-concession",
+  "dagster-io/dagster#34245": "[dagster-dbt] Fix cautious and buildable indirect selection in YAML selectors",
   "debpalash/VoiceStudio#2174": "Name every Kokoro language from the installed table",
   "debpalash/VoiceStudio#2444": "Say a long reference is too long when no speech-to-text model is installed",
   "desplega-ai/agent-swarm#1652": "Accept the dsh provider in PricingProviderSchema",

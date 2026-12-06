@@ -32,16 +32,16 @@
 | Project | Stars | Fix |
 |---|--:|---|
 | [openclaw/openclaw #161454](https://github.com/openclaw/openclaw/pull/161454) | 395.7k | Pass the responding agent to summary model acquisition |
-| [affaan-m/ECC #3267](https://github.com/affaan-m/ECC/pull/3267) | 317k | Honor CLAUDE_CONFIG_DIR for the default agent data home |
-| [affaan-m/ECC #3525](https://github.com/affaan-m/ECC/pull/3525) | 317k | Raise on unparseable skill-comply classifier output |
-| [nextlevelbuilder/ui-ux-pro-max-skill #526](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/pull/526) | 159.3k | Keep icon generator from corrupting SVGs or truncating output |
+| [affaan-m/ECC #3267](https://github.com/affaan-m/ECC/pull/3267) | 317.1k | Honor CLAUDE_CONFIG_DIR for the default agent data home |
+| [affaan-m/ECC #3525](https://github.com/affaan-m/ECC/pull/3525) | 317.1k | Raise on unparseable skill-comply classifier output |
+| [nextlevelbuilder/ui-ux-pro-max-skill #526](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/pull/526) | 159.4k | Keep icon generator from corrupting SVGs or truncating output |
 | [harry0703/MoneyPrinterTurbo #1585](https://github.com/harry0703/MoneyPrinterTurbo/pull/1585) | 147.7k | Require --video-materials for the local video source |
-| [debpalash/VoiceStudio #2174](https://github.com/debpalash/VoiceStudio/pull/2174) | 123.4k | Name every Kokoro language from the installed table |
-| [debpalash/VoiceStudio #2444](https://github.com/debpalash/VoiceStudio/pull/2444) | 123.4k | Say a long reference is too long when no speech-to-text model is installed |
-| [thedotmack/claude-mem #4767](https://github.com/thedotmack/claude-mem/pull/4767) | 121.8k | Show help for install, update, uninstall and other action verbs instead of running them |
-| [thedotmack/claude-mem #4879](https://github.com/thedotmack/claude-mem/pull/4879) | 121.8k | Skip V2 setup when the context has no checkout directory |
+| [debpalash/VoiceStudio #2174](https://github.com/debpalash/VoiceStudio/pull/2174) | 123.5k | Name every Kokoro language from the installed table |
+| [debpalash/VoiceStudio #2444](https://github.com/debpalash/VoiceStudio/pull/2444) | 123.5k | Say a long reference is too long when no speech-to-text model is installed |
+| [thedotmack/claude-mem #4767](https://github.com/thedotmack/claude-mem/pull/4767) | 121.9k | Show help for install, update, uninstall and other action verbs instead of running them |
+| [thedotmack/claude-mem #4879](https://github.com/thedotmack/claude-mem/pull/4879) | 121.9k | Skip V2 setup when the context has no checkout directory |
 | [mrdoob/three.js #34729](https://github.com/mrdoob/three.js/pull/34729) | 120.4k | WebGLBackend: Fix clear() with a disabled color write mask. |
-| [mui/material-ui #49481](https://github.com/mui/material-ui/pull/49481) | 99.4k | [material-ui] Fix `theme.vars` types for zIndex, opacity and action opacities |
+| [mui/material-ui #49481](https://github.com/mui/material-ui/pull/49481) | 99.5k | [material-ui] Fix `theme.vars` types for zIndex, opacity and action opacities |
 | [tailwindlabs/tailwindcss #20569](https://github.com/tailwindlabs/tailwindcss/pull/20569) | 99.1k | Use `margin-trim: block` in the `@property` fallback detection |
 | [Egonex-AI/Understand-Anything #728](https://github.com/Egonex-AI/Understand-Anything/pull/728) | 95.5k | Resolve `from . import NAME` to the package __init__.py |
 | [rtk-ai/rtk #4356](https://github.com/rtk-ai/rtk/pull/4356) | 88.9k | Match namespaced bash tool name in the Vibe hook |
@@ -51,11 +51,11 @@
 | [OpenMontageInc/OpenMontage #773](https://github.com/OpenMontageInc/OpenMontage/pull/773) | 85.7k | Reject unusable ffprobe duration when fading out a track |
 | [ruvnet/ruflo #3571](https://github.com/ruvnet/ruflo/pull/3571) | 82.9k | Validate namespace on memory store and memory import |
 | [ruvnet/ruflo #3636](https://github.com/ruvnet/ruflo/pull/3636) | 82.9k | Use a key separator the memory validator accepts for edges |
-| [headroomlabs-ai/headroom #3944](https://github.com/headroomlabs-ai/headroom/pull/3944) | 81.5k | Keep the upstream 4xx status on send_message errors |
-| [headroomlabs-ai/headroom #4308](https://github.com/headroomlabs-ai/headroom/pull/4308) | 81.5k | Route /v1/models to the x-headroom-base-url upstream |
-| [headroomlabs-ai/headroom #4445](https://github.com/headroomlabs-ai/headroom/pull/4445) | 81.5k | Pass RUNTIME_HOME=/root for root bake targets |
-| [unslothai/unsloth #12733](https://github.com/unslothai/unsloth/pull/12733) | 81.1k | Studio: leave a bracketed IPv6 host unchanged in dial_host |
-| [unslothai/unsloth #13790](https://github.com/unslothai/unsloth/pull/13790) | 81.1k | Studio: do not re-send the image generate POST after a dropped connection |
+| [headroomlabs-ai/headroom #3944](https://github.com/headroomlabs-ai/headroom/pull/3944) | 81.6k | Keep the upstream 4xx status on send_message errors |
+| [headroomlabs-ai/headroom #4308](https://github.com/headroomlabs-ai/headroom/pull/4308) | 81.6k | Route /v1/models to the x-headroom-base-url upstream |
+| [headroomlabs-ai/headroom #4445](https://github.com/headroomlabs-ai/headroom/pull/4445) | 81.6k | Pass RUNTIME_HOME=/root for root bake targets |
+| [unslothai/unsloth #12733](https://github.com/unslothai/unsloth/pull/12733) | 81.2k | Studio: leave a bracketed IPv6 host unchanged in dial_host |
+| [unslothai/unsloth #13790](https://github.com/unslothai/unsloth/pull/13790) | 81.2k | Studio: do not re-send the image generate POST after a dropped connection |
 | [nestjs/nest #17972](https://github.com/nestjs/nest/pull/17972) | 77.3k | Keep grpc response errors out of the request stream |
 | [Fission-AI/OpenSpec #2028](https://github.com/Fission-AI/OpenSpec/pull/2028) | 76.5k | Find spec and design artifacts by output path |
 | [Fission-AI/OpenSpec #2052](https://github.com/Fission-AI/OpenSpec/pull/2052) | 76.5k | Allow symlinked openspec/changes and specs |
@@ -67,11 +67,11 @@
 | [docling-project/docling #4476](https://github.com/docling-project/docling/pull/4476) | 71.5k | Let the extension pick between OLE2 legacy Office formats |
 | [code-yeongyu/oh-my-openagent #9242](https://github.com/code-yeongyu/oh-my-openagent/pull/9242) | 71.3k | Sandbox OMO_MEMORY_HOME in isolatedChildEnv |
 | [code-yeongyu/oh-my-openagent #9674](https://github.com/code-yeongyu/oh-my-openagent/pull/9674) | 71.3k | Ignore shards created before the test process started |
-| [HKUDS/DeepTutor #1992](https://github.com/HKUDS/DeepTutor/pull/1992) | 65.7k | Scope Codex prompt cache key to the conversation and send session-id |
-| [HKUDS/DeepTutor #2000](https://github.com/HKUDS/DeepTutor/pull/2000) | 65.7k | Show the picked option's text next to its letter in the grade seed |
+| [HKUDS/DeepTutor #1992](https://github.com/HKUDS/DeepTutor/pull/1992) | 65.8k | Scope Codex prompt cache key to the conversation and send session-id |
+| [HKUDS/DeepTutor #2000](https://github.com/HKUDS/DeepTutor/pull/2000) | 65.8k | Show the picked option's text next to its letter in the grade seed |
 | [hindsightai/hindsight #4752](https://github.com/hindsightai/hindsight/pull/4752) | 65.1k | Build the Anthropic client's timeout with anthropic.Timeout |
 | [tw93/Pake #1393](https://github.com/tw93/Pake/pull/1393) | 64.3k | Set `StartupWMClass` so Linux docks match the window to its launcher |
-| [rclone/rclone #10040](https://github.com/rclone/rclone/pull/10040) | 61.5k | Webdav: fix Nextcloud public share access by sending X-Requested-With |
+| [rclone/rclone #10040](https://github.com/rclone/rclone/pull/10040) | 61.6k | Webdav: fix Nextcloud public share access by sending X-Requested-With |
 | [multica-ai/multica #8967](https://github.com/multica-ai/multica/pull/8967) | 59.2k | MUL-7816 fix(taskfailure): classify a 403 usage limit as provider quota, not auth |
 | [multica-ai/multica #9018](https://github.com/multica-ai/multica/pull/9018) | 59.2k | MUL-7847 fix(task): comment terminal failure on issue when sweeper fails task |
 | [TryGhost/Ghost #31511](https://github.com/TryGhost/Ghost/pull/31511) | 56k | Fixed uncomping a member not cancelling their complimentary subscription |
@@ -103,9 +103,9 @@
 | [vercel/turborepo #14418](https://github.com/vercel/turborepo/pull/14418) | 31.4k | Preserve symlinked AGENTS.md when updating agent guidance |
 | [vercel/turborepo #14868](https://github.com/vercel/turborepo/pull/14868) | 31.4k | Exit quietly when `turbo ls` output is piped to a closed reader |
 | [QwenLM/qwen-code #13077](https://github.com/QwenLM/qwen-code/pull/13077) | 31.1k | Report a spawn failure of the CLI child instead of exiting silently |
-| [fyne-io/fyne #6574](https://github.com/fyne-io/fyne/pull/6574) | 28.9k | Fix external tree binding ignoring changes to ids on Reload |
 | [NVIDIA/SkillSpector #637](https://github.com/NVIDIA/SkillSpector/pull/637) | 28.9k | Fingerprint every occurrence of a deduplicated finding |
 | [NVIDIA/SkillSpector #774](https://github.com/NVIDIA/SkillSpector/pull/774) | 28.9k | Honor optionalDependencies in package.json extraction |
+| [fyne-io/fyne #6574](https://github.com/fyne-io/fyne/pull/6574) | 28.9k | Fix external tree binding ignoring changes to ids on Reload |
 | [valkey-io/valkey #4941](https://github.com/valkey-io/valkey/pull/4941) | 28k | Skip post-snapshot keys when expediting for MOVE and COPY in forkless BGSAVE |
 | [mihomo-party-org/clash-party #2248](https://github.com/mihomo-party-org/clash-party/pull/2248) | 27.5k | Retry admin privilege check on timeout instead of caching false |
 | [angular/angular-cli #34400](https://github.com/angular/angular-cli/pull/34400) | 27k | Add integrity metadata for all initial chunks beyond the module preload limit |
@@ -117,9 +117,9 @@
 | [Automattic/harper #4450](https://github.com/Automattic/harper/pull/4450) | 18.2k | Don't insert a space between ¥ and the amount |
 | [opensandbox-group/OpenSandbox #2082](https://github.com/opensandbox-group/OpenSandbox/pull/2082) | 18.2k | Skip pause dispatch for an already Paused BatchSandbox |
 | [dagster-io/dagster #34245](https://github.com/dagster-io/dagster/pull/34245) | 16.5k | [dagster-dbt] Fix cautious and buildable indirect selection in YAML selectors |
-| [rjsf-team/react-jsonschema-form #5397](https://github.com/rjsf-team/react-jsonschema-form/pull/5397) | 15.9k | Fix getDateTimeLocalValue() for epoch numbers and Date values |
-| [rjsf-team/react-jsonschema-form #5443](https://github.com/rjsf-team/react-jsonschema-form/pull/5443) | 15.9k | List an extraErrors message once when it matches a validator error |
-| [rjsf-team/react-jsonschema-form #5450](https://github.com/rjsf-team/react-jsonschema-form/pull/5450) | 15.9k | ColSpan map fallthrough and schema-type defaults in ObjectFieldTemplate |
+| [rjsf-team/react-jsonschema-form #5397](https://github.com/rjsf-team/react-jsonschema-form/pull/5397) | 16k | Fix getDateTimeLocalValue() for epoch numbers and Date values |
+| [rjsf-team/react-jsonschema-form #5443](https://github.com/rjsf-team/react-jsonschema-form/pull/5443) | 16k | List an extraErrors message once when it matches a validator error |
+| [rjsf-team/react-jsonschema-form #5450](https://github.com/rjsf-team/react-jsonschema-form/pull/5450) | 16k | ColSpan map fallthrough and schema-type defaults in ObjectFieldTemplate |
 | [semantica-agi/semantica #1844](https://github.com/semantica-agi/semantica/pull/1844) | 15k | Build the PageRank adjacency once for a graph dict, not per node |
 | [semantica-agi/semantica #1847](https://github.com/semantica-agi/semantica/pull/1847) | 15k | Sync the facade mirror on backend update_vectors |
 | [maplibre/maplibre-gl-js #8553](https://github.com/maplibre/maplibre-gl-js/pull/8553) | 12.3k | Globe camera no longer throws when padding exceeds the viewport |
@@ -182,15 +182,15 @@
 | [unstablebuild/rune #185](https://github.com/unstablebuild/rune/pull/185) | 1.9k | Fix f/F/t/T and ;/, dropping visual mode |
 | [camunda/camunda-modeler #6223](https://github.com/camunda/camunda-modeler/pull/6223) | 1.7k | Resync overview viewbox when the panel is reopened |
 | [mixelpixx/Konnect #726](https://github.com/mixelpixx/Konnect/pull/726) | 1.5k | Match search_jlcpcb_parts queries word by word |
-| [reticlehq/reticle #1169](https://github.com/reticlehq/reticle/pull/1169) | 1.3k | Read a native label for any labelable element, not just form fields |
-| [reticlehq/reticle #1170](https://github.com/reticlehq/reticle/pull/1170) | 1.3k | Stop telling a bare-getter store that no store is registered |
-| [reticlehq/reticle #1182](https://github.com/reticlehq/reticle/pull/1182) | 1.3k | Stop treating a bumped version token as a dropped write |
-| [reticlehq/reticle #1183](https://github.com/reticlehq/reticle/pull/1183) | 1.3k | Recognise a corepack-only package manager instead of refusing it |
-| [reticlehq/reticle #1188](https://github.com/reticlehq/reticle/pull/1188) | 1.3k | Reject unrecognised seedStorage keys instead of stripping them |
-| [reticlehq/reticle #1192](https://github.com/reticlehq/reticle/pull/1192) | 1.3k | Count a live session as connection evidence in initialize |
-| [reticlehq/reticle #1381](https://github.com/reticlehq/reticle/pull/1381) | 1.3k | Keep the lease marker across a server redirect (#1352) |
-| [reticlehq/reticle #1382](https://github.com/reticlehq/reticle/pull/1382) | 1.3k | Read gate and watch coverage per flow, not from the newest run |
-| [reticlehq/reticle #1605](https://github.com/reticlehq/reticle/pull/1605) | 1.3k | Gate names flows without sources instead of claiming nothing drove the file |
+| [reticlehq/reticle #1169](https://github.com/reticlehq/reticle/pull/1169) | 1.4k | Read a native label for any labelable element, not just form fields |
+| [reticlehq/reticle #1170](https://github.com/reticlehq/reticle/pull/1170) | 1.4k | Stop telling a bare-getter store that no store is registered |
+| [reticlehq/reticle #1182](https://github.com/reticlehq/reticle/pull/1182) | 1.4k | Stop treating a bumped version token as a dropped write |
+| [reticlehq/reticle #1183](https://github.com/reticlehq/reticle/pull/1183) | 1.4k | Recognise a corepack-only package manager instead of refusing it |
+| [reticlehq/reticle #1188](https://github.com/reticlehq/reticle/pull/1188) | 1.4k | Reject unrecognised seedStorage keys instead of stripping them |
+| [reticlehq/reticle #1192](https://github.com/reticlehq/reticle/pull/1192) | 1.4k | Count a live session as connection evidence in initialize |
+| [reticlehq/reticle #1381](https://github.com/reticlehq/reticle/pull/1381) | 1.4k | Keep the lease marker across a server redirect (#1352) |
+| [reticlehq/reticle #1382](https://github.com/reticlehq/reticle/pull/1382) | 1.4k | Read gate and watch coverage per flow, not from the newest run |
+| [reticlehq/reticle #1605](https://github.com/reticlehq/reticle/pull/1605) | 1.4k | Gate names flows without sources instead of claiming nothing drove the file |
 | [desplega-ai/agent-swarm #1652](https://github.com/desplega-ai/agent-swarm/pull/1652) | 1.2k | Accept the dsh provider in PricingProviderSchema |
 | [rust-fuzz/arbitrary #242](https://github.com/rust-fuzz/arbitrary/pull/242) | 890 | Move `derive_arbitrary` to syn 3 and raise the MSRV to 1.71 |
 | [bazelbuild/rules_rust #4282](https://github.com/bazelbuild/rules_rust/pull/4282) | 858 | Set the Apple deployment target for rustc from the linker args |

@@ -2,7 +2,7 @@
   <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/card-dark-m.svg">
   <source media="(max-width: 640px)" srcset="assets/card-light-m.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-dark.svg">
-  <img alt="Y.B. (drakeo338). 177 open-source fixes merged into 104 projects, including LangChain OpenWiki, MapLibre GL JS, Tencent BrowserSkill, Bazel rules_rust, Pake, VoiceStudio, Hindsight and DB-GPT. In memory of Drakeo the Ruler (1993-2021)." src="assets/card-light.svg" width="100%">
+  <img alt="Y.B. (drakeo338). 175 open-source fixes merged into 103 projects, including LangChain OpenWiki, MapLibre GL JS, Tencent BrowserSkill, Bazel rules_rust, Pake, VoiceStudio, Hindsight and DB-GPT. In memory of Drakeo the Ruler (1993-2021)." src="assets/card-light.svg" width="100%">
 </picture>
 
 <picture>
@@ -32,18 +32,16 @@
 | Project | Stars | Fix |
 |---|--:|---|
 | [openclaw/openclaw #161454](https://github.com/openclaw/openclaw/pull/161454) | 395.7k | Pass the responding agent to summary model acquisition |
-| [affaan-m/ECC #3267](https://github.com/affaan-m/ECC/pull/3267) | 317.6k | Honor CLAUDE_CONFIG_DIR for the default agent data home |
-| [affaan-m/ECC #3525](https://github.com/affaan-m/ECC/pull/3525) | 317.6k | Raise on unparseable skill-comply classifier output |
-| [nextlevelbuilder/ui-ux-pro-max-skill #526](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/pull/526) | 159.8k | Keep icon generator from corrupting SVGs or truncating output |
+| [affaan-m/ECC #3267](https://github.com/affaan-m/ECC/pull/3267) | 317.7k | Honor CLAUDE_CONFIG_DIR for the default agent data home |
+| [affaan-m/ECC #3525](https://github.com/affaan-m/ECC/pull/3525) | 317.7k | Raise on unparseable skill-comply classifier output |
+| [nextlevelbuilder/ui-ux-pro-max-skill #526](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/pull/526) | 159.9k | Keep icon generator from corrupting SVGs or truncating output |
 | [harry0703/MoneyPrinterTurbo #1585](https://github.com/harry0703/MoneyPrinterTurbo/pull/1585) | 148k | Require --video-materials for the local video source |
-| [debpalash/VoiceStudio #2174](https://github.com/debpalash/VoiceStudio/pull/2174) | 124.2k | Name every Kokoro language from the installed table |
-| [debpalash/VoiceStudio #2444](https://github.com/debpalash/VoiceStudio/pull/2444) | 124.2k | Say a long reference is too long when no speech-to-text model is installed |
 | [thedotmack/claude-mem #4767](https://github.com/thedotmack/claude-mem/pull/4767) | 122k | Show help for install, update, uninstall and other action verbs instead of running them |
 | [thedotmack/claude-mem #4879](https://github.com/thedotmack/claude-mem/pull/4879) | 122k | Skip V2 setup when the context has no checkout directory |
 | [mrdoob/three.js #34729](https://github.com/mrdoob/three.js/pull/34729) | 120.5k | WebGLBackend: Fix clear() with a disabled color write mask. |
 | [mui/material-ui #49481](https://github.com/mui/material-ui/pull/49481) | 99.5k | [material-ui] Fix `theme.vars` types for zIndex, opacity and action opacities |
 | [tailwindlabs/tailwindcss #20569](https://github.com/tailwindlabs/tailwindcss/pull/20569) | 99.2k | Use `margin-trim: block` in the `@property` fallback detection |
-| [Egonex-AI/Understand-Anything #728](https://github.com/Egonex-AI/Understand-Anything/pull/728) | 95.6k | Resolve `from . import NAME` to the package __init__.py |
+| [Egonex-AI/Understand-Anything #728](https://github.com/Egonex-AI/Understand-Anything/pull/728) | 95.7k | Resolve `from . import NAME` to the package __init__.py |
 | [rtk-ai/rtk #4356](https://github.com/rtk-ai/rtk/pull/4356) | 89k | Match namespaced bash tool name in the Vibe hook |
 | [unclecode/crawl4ai #2329](https://github.com/unclecode/crawl4ai/pull/2329) | 88.6k | Keep a space where a whitespace-only element is removed |
 | [unclecode/crawl4ai #2339](https://github.com/unclecode/crawl4ai/pull/2339) | 88.6k | Count queued next-level URLs against max_pages in BFS |
@@ -51,11 +49,11 @@
 | [OpenMontageInc/OpenMontage #773](https://github.com/OpenMontageInc/OpenMontage/pull/773) | 85.9k | Reject unusable ffprobe duration when fading out a track |
 | [ruvnet/ruflo #3571](https://github.com/ruvnet/ruflo/pull/3571) | 83k | Validate namespace on memory store and memory import |
 | [ruvnet/ruflo #3636](https://github.com/ruvnet/ruflo/pull/3636) | 83k | Use a key separator the memory validator accepts for edges |
+| [unslothai/unsloth #12733](https://github.com/unslothai/unsloth/pull/12733) | 81.7k | Studio: leave a bracketed IPv6 host unchanged in dial_host |
+| [unslothai/unsloth #13790](https://github.com/unslothai/unsloth/pull/13790) | 81.7k | Studio: do not re-send the image generate POST after a dropped connection |
 | [headroomlabs-ai/headroom #3944](https://github.com/headroomlabs-ai/headroom/pull/3944) | 81.6k | Keep the upstream 4xx status on send_message errors |
 | [headroomlabs-ai/headroom #4308](https://github.com/headroomlabs-ai/headroom/pull/4308) | 81.6k | Route /v1/models to the x-headroom-base-url upstream |
 | [headroomlabs-ai/headroom #4445](https://github.com/headroomlabs-ai/headroom/pull/4445) | 81.6k | Pass RUNTIME_HOME=/root for root bake targets |
-| [unslothai/unsloth #12733](https://github.com/unslothai/unsloth/pull/12733) | 81.6k | Studio: leave a bracketed IPv6 host unchanged in dial_host |
-| [unslothai/unsloth #13790](https://github.com/unslothai/unsloth/pull/13790) | 81.6k | Studio: do not re-send the image generate POST after a dropped connection |
 | [nestjs/nest #17972](https://github.com/nestjs/nest/pull/17972) | 77.3k | Keep grpc response errors out of the request stream |
 | [Fission-AI/OpenSpec #2028](https://github.com/Fission-AI/OpenSpec/pull/2028) | 76.5k | Find spec and design artifacts by output path |
 | [Fission-AI/OpenSpec #2052](https://github.com/Fission-AI/OpenSpec/pull/2052) | 76.5k | Allow symlinked openspec/changes and specs |
@@ -67,9 +65,9 @@
 | [docling-project/docling #4476](https://github.com/docling-project/docling/pull/4476) | 71.5k | Let the extension pick between OLE2 legacy Office formats |
 | [code-yeongyu/oh-my-openagent #9242](https://github.com/code-yeongyu/oh-my-openagent/pull/9242) | 71.3k | Sandbox OMO_MEMORY_HOME in isolatedChildEnv |
 | [code-yeongyu/oh-my-openagent #9674](https://github.com/code-yeongyu/oh-my-openagent/pull/9674) | 71.3k | Ignore shards created before the test process started |
-| [HKUDS/DeepTutor #1992](https://github.com/HKUDS/DeepTutor/pull/1992) | 65.9k | Scope Codex prompt cache key to the conversation and send session-id |
-| [HKUDS/DeepTutor #2000](https://github.com/HKUDS/DeepTutor/pull/2000) | 65.9k | Show the picked option's text next to its letter in the grade seed |
-| [hindsightai/hindsight #4752](https://github.com/hindsightai/hindsight/pull/4752) | 65.2k | Build the Anthropic client's timeout with anthropic.Timeout |
+| [HKUDS/DeepTutor #1992](https://github.com/HKUDS/DeepTutor/pull/1992) | 66k | Scope Codex prompt cache key to the conversation and send session-id |
+| [HKUDS/DeepTutor #2000](https://github.com/HKUDS/DeepTutor/pull/2000) | 66k | Show the picked option's text next to its letter in the grade seed |
+| [hindsightai/hindsight #4752](https://github.com/hindsightai/hindsight/pull/4752) | 65.3k | Build the Anthropic client's timeout with anthropic.Timeout |
 | [tw93/Pake #1393](https://github.com/tw93/Pake/pull/1393) | 64.3k | Set `StartupWMClass` so Linux docks match the window to its launcher |
 | [rclone/rclone #10040](https://github.com/rclone/rclone/pull/10040) | 61.6k | Webdav: fix Nextcloud public share access by sending X-Requested-With |
 | [MemPalace/mempalace #2628](https://github.com/MemPalace/mempalace/pull/2628) | 60.8k | Retry a readonly quick_check refusal on a writable connection |
@@ -82,13 +80,13 @@
 | [mudler/LocalAI #12766](https://github.com/mudler/LocalAI/pull/12766) | 50.7k | Honour the language option when loading the model |
 | [abhigyanpatwari/GitNexus #3478](https://github.com/abhigyanpatwari/GitNexus/pull/3478) | 49.1k | Run Leiden in a worker so its timeout can fire |
 | [zhayujie/CowAgent #3357](https://github.com/zhayujie/CowAgent/pull/3357) | 48.3k | Find the git sub-command after global options in read-only mode |
-| [soxoj/maigret #3198](https://github.com/soxoj/maigret/pull/3198) | 41.6k | Disable CGTrader behind AWS WAF challenge |
+| [soxoj/maigret #3198](https://github.com/soxoj/maigret/pull/3198) | 41.7k | Disable CGTrader behind AWS WAF challenge |
 | [umami-software/umami #4648](https://github.com/umami-software/umami/pull/4648) | 40.6k | Fix heatmap snapshot height being set by a single tall outlier click |
 | [gofiber/fiber #4728](https://github.com/gofiber/fiber/pull/4728) | 40.4k | 🐛 bug: reject static partial wildcard matches that cross a path segment boundary |
 | [google/langextract #577](https://github.com/google/langextract/pull/577) | 39.5k | Stop dict_to_annotated_document from mutating its input |
 | [TriliumNext/Trilium #11895](https://github.com/TriliumNext/Trilium/pull/11895) | 39.3k | Refresh the Markdown preview on note switch |
 | [ueberdosis/tiptap #8414](https://github.com/ueberdosis/tiptap/pull/8414) | 39.2k | Escape a literal exclamation mark before a link |
-| [restic/restic #22086](https://github.com/restic/restic/pull/22086) | 37.7k | Restorer: rewrite partially matching hard-linked files in full |
+| [restic/restic #22086](https://github.com/restic/restic/pull/22086) | 37.8k | Restorer: rewrite partially matching hard-linked files in full |
 | [solidjs/solid #3716](https://github.com/solidjs/solid/pull/3716) | 37.1k | A run that committed undefined is not WASTED_RECOMPUTE |
 | [solidjs/solid #3730](https://github.com/solidjs/solid/pull/3730) | 37.1k | Exit raw text mode after a self-closing raw text element |
 | [MetaCubeX/mihomo #3283](https://github.com/MetaCubeX/mihomo/pull/3283) | 36.4k | Keep fake-ip allocation state when cloning the pool on reload |
@@ -136,7 +134,7 @@
 | [MakazhanAlpamys/Soup #1479](https://github.com/MakazhanAlpamys/Soup/pull/1479) | 11.1k | Honour --device in the transformers loader |
 | [MakazhanAlpamys/Soup #1709](https://github.com/MakazhanAlpamys/Soup/pull/1709) | 11.1k | Report a reusable layer-shard cache at its real size in the disk pre-flight |
 | [MakazhanAlpamys/Soup #2063](https://github.com/MakazhanAlpamys/Soup/pull/2063) | 11.1k | Read bfloat16 adapters in adapters check and adapters diff (#2058) |
-| [Tencent/BrowserSkill #283](https://github.com/Tencent/BrowserSkill/pull/283) | 10.9k | Re-arm lazy tools from history after a plugin reload |
+| [Tencent/BrowserSkill #283](https://github.com/Tencent/BrowserSkill/pull/283) | 11k | Re-arm lazy tools from history after a plugin reload |
 | [alvinunreal/oh-my-opencode-slim #1369](https://github.com/alvinunreal/oh-my-opencode-slim/pull/1369) | 10.5k | Keep checkpoint snapshot ids unique across restarts |
 | [alvinunreal/oh-my-opencode-slim #1458](https://github.com/alvinunreal/oh-my-opencode-slim/pull/1458) | 10.5k | Keep board snapshots whose anchors survive compaction |
 | [alvinunreal/oh-my-opencode-slim #1468](https://github.com/alvinunreal/oh-my-opencode-slim/pull/1468) | 10.5k | Never store a raw session ID as the agent name |
@@ -152,9 +150,9 @@
 | [eugeniughelbur/obsidian-second-brain #310](https://github.com/eugeniughelbur/obsidian-second-brain/pull/310) | 5.6k | Resolve `bash` by path so WSL's launcher never runs the test suite |
 | [eugeniughelbur/obsidian-second-brain #346](https://github.com/eugeniughelbur/obsidian-second-brain/pull/346) | 5.6k | Make a fresh vault read clean in the MCP health check |
 | [eugeniughelbur/obsidian-second-brain #347](https://github.com/eugeniughelbur/obsidian-second-brain/pull/347) | 5.6k | Fire the Hermes session hook on on_session_finalize, not per turn |
-| [kirodotdev/KiroCrew #15120](https://github.com/kirodotdev/KiroCrew/pull/15120) | 5.2k | Keep the answer visible when a recycle notice trails it |
-| [kirodotdev/KiroCrew #15127](https://github.com/kirodotdev/KiroCrew/pull/15127) | 5.2k | Keep deleted semantic facts deleted on automated writes |
-| [kirodotdev/KiroCrew #15233](https://github.com/kirodotdev/KiroCrew/pull/15233) | 5.2k | Log a missing spool without a traceback |
+| [kirodotdev/KiroCrew #15120](https://github.com/kirodotdev/KiroCrew/pull/15120) | 5.3k | Keep the answer visible when a recycle notice trails it |
+| [kirodotdev/KiroCrew #15127](https://github.com/kirodotdev/KiroCrew/pull/15127) | 5.3k | Keep deleted semantic facts deleted on automated writes |
+| [kirodotdev/KiroCrew #15233](https://github.com/kirodotdev/KiroCrew/pull/15233) | 5.3k | Log a missing spool without a traceback |
 | [ministackorg/ministack #1855](https://github.com/ministackorg/ministack/pull/1855) | 5.2k | Report a bare-string RIE timeout as a function error |
 | [ministackorg/ministack #1968](https://github.com/ministackorg/ministack/pull/1968) | 5.2k | Start Node.js and Python functions in the code directory |
 | [ministackorg/ministack #2064](https://github.com/ministackorg/ministack/pull/2064) | 5.2k | Authorize DynamoDB transactions per item |
@@ -206,7 +204,7 @@
 | [Cotal-AI/Cotal #2668](https://github.com/Cotal-AI/Cotal/pull/2668) | 422 | Report the last probe outcome when detached readiness times out |
 | [Cotal-AI/Cotal #2694](https://github.com/Cotal-AI/Cotal/pull/2694) | 422 | Read the deregister issuance gate through core's reader |
 | [Cotal-AI/Cotal #4080](https://github.com/Cotal-AI/Cotal/pull/4080) | 422 | Ignore a model check that settles after teardown |
-| [selimfirat/pysad #213](https://github.com/selimfirat/pysad/pull/213) | 323 | Accept plain lists in PYODScoreEnsembler.transform_partial |
+| [selimfirat/pysad #213](https://github.com/selimfirat/pysad/pull/213) | 325 | Accept plain lists in PYODScoreEnsembler.transform_partial |
 | [StellarTickets/backend #322](https://github.com/StellarTickets/backend/pull/322) | 0 | Normalize email to lowercase on register and login |
 <!-- merged:end -->
 

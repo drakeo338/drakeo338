@@ -14,13 +14,6 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=drakeo338&hide_border=true&background=00000000&ring=7dd3fc&fire=7dd3fc&currStreakNum=e5edf7&sideNums=e5edf7&currStreakLabel=8fd3ff&sideLabels=97a5ba&dates=76849c&stroke=1e293b">
-    <img alt="GitHub contribution streak for drakeo338" src="https://streak-stats.demolab.com?user=drakeo338&hide_border=true&background=00000000&ring=0b63a8&fire=0b63a8&currStreakNum=0f1a2b&sideNums=0f1a2b&currStreakLabel=0b63a8&sideLabels=4b5a70&dates=66758c&stroke=d3dbe7">
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Crust%2Cgo%2Cbash&theme=dark">
     <img alt="Python, TypeScript, JavaScript, Rust, Go, Bash" src="https://skillicons.dev/icons?i=py,ts,js,rust,go,bash&theme=light">
   </picture>

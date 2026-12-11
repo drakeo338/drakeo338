@@ -14,10 +14,21 @@ conventional-commit prefix such as "fix(engine): " is stripped and the first
 letter is capitalised), and that entry is written back to data/fixes.json so
 it can be hand-edited afterwards.
 
+GitHub search sometimes leaves out a merged PR, so every PR in data/fixes.json
+that the search did not return is also read directly (GET
+/repos/{owner}/{repo}/pulls/{n}) and kept if it was merged. One that is gone
+(404) stays out, and one whose repo was renamed is counted once, under the new
+name.
+
 The fix counts embedded in README.md's image alt text and in every SVG under
 assets/ ("N open-source fixes merged into M projects", "M projects (N PRs)",
 and the tile numbers marked class="n-prs" / class="n-projects") are updated
 to match. scripts/build_assets.py regenerates those SVGs from scratch.
+
+The merge time of every PR in the table is written to data/merge_dates.json
+(keyed "owner/repo#N", rewritten in full on each run), and the all-time
+running-total chart (assets/chart-*.svg) and its alt text in README.md are
+redrawn from it with build_assets.write_charts().
 
 Usage:
     GH_TOKEN=... python3 scripts/refresh.py [--dry-run]
@@ -36,9 +47,13 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
+sys.dont_write_bytecode = True  # no scripts/__pycache__ for the workflow's `git add -A` to pick up
+import build_assets  # noqa: E402  (same folder: draws the running-total chart)
+
 ROOT = Path(__file__).resolve().parent.parent
 README = ROOT / "README.md"
 FIXES = ROOT / "data" / "fixes.json"
+MERGE_DATES = build_assets.DATES  # data/merge_dates.json
 ASSETS = ROOT / "assets"  # every SVG in here gets its counts rewritten
 
 OWNER = "drakeo338"
@@ -120,6 +135,44 @@ def parse_pr_url(html_url):
     return owner, repo, int(num)
 
 
+def missed_by_search(items, fixes):
+    """Merged PRs in data/fixes.json that the search did not return, shaped like search results.
+
+    GitHub search sometimes stops returning a merged PR (on 7 Dec 2026 it dropped both
+    debpalash/VoiceStudio PRs), so each data/fixes.json key the search did not return is read
+    directly. A PR that is gone (404) or not merged stays out. A renamed repo answers under its new
+    name, which the search has usually returned already, so that PR is not counted twice; if it
+    has not, the hand-written fix text is copied to the new key.
+    """
+    seen = set()
+    for it in items:
+        parsed = parse_pr_url(it.get("html_url"))
+        if parsed:
+            seen.add("{}/{}#{}".format(*parsed).lower())
+    found = []
+    for key in sorted(fixes):
+        if key.lower() in seen:
+            continue
+        full, num = key.rsplit("#", 1)
+        try:
+            pr = api_get(f"/repos/{full}/pulls/{num}")
+        except urllib.error.HTTPError as e:
+            if e.code in (404, 410, 451):  # deleted, made private or blocked
+                continue
+            raise
+        parsed = parse_pr_url(pr.get("html_url"))
+        if not parsed or not pr.get("merged_at"):
+            continue
+        now = "{}/{}#{}".format(*parsed)
+        if now.lower() in seen:
+            continue
+        seen.add(now.lower())
+        fixes.setdefault(now, fixes[key])
+        found.append({"html_url": pr["html_url"], "title": pr.get("title", ""), "closed_at": pr.get("closed_at"),
+                      "pull_request": {"merged_at": pr["merged_at"]}})
+    return found
+
+
 def format_stars(n):
     if n >= 1000:
         v = n / 1000.0
@@ -142,20 +195,26 @@ def strip_conventional_prefix(title):
 
 def load_fixes():
     if FIXES.exists():
-        return json.loads(FIXES.read_text())
+        return json.loads(FIXES.read_text(encoding="utf-8"))
     return {}
 
 
 def save_fixes(fixes):
     FIXES.parent.mkdir(parents=True, exist_ok=True)
-    FIXES.write_text(json.dumps(fixes, indent=2, sort_keys=True) + "\n")
+    build_assets.write(FIXES, json.dumps(fixes, indent=2, sort_keys=True) + "\n")
+
+
+def save_merge_dates(rows):
+    """Merge time of every PR in the table, the data the running-total chart is drawn from."""
+    dates = {f"{r['owner']}/{r['repo']}#{r['num']}": r["merged_at"] for r in rows}
+    build_assets.write(MERGE_DATES, json.dumps(dates, indent=2, sort_keys=True) + "\n")
 
 
 def seed_fixes_from_readme(fixes):
     """First run only: pick up the hand-written fix text already in README.md."""
     if not README.exists():
         return fixes
-    for line in README.read_text().splitlines():
+    for line in README.read_text(encoding="utf-8").splitlines():
         m = README_ROW_RE.match(line.strip())
         if not m:
             continue
@@ -209,6 +268,7 @@ def main(argv):
         fixes = seed_fixes_from_readme(fixes)
 
     items = search_merged_prs(OWNER)
+    items += missed_by_search(items, fixes)
 
     rows_by_key = {}
     star_cache = {}
@@ -230,7 +290,11 @@ def main(argv):
         else:
             fix = strip_conventional_prefix(it.get("title", "")) or it.get("title", "")
             fixes[key] = fix
-        rows_by_key[key] = {"owner": owner, "repo": repo, "num": num, "stars": stars, "fix": fix}
+        merged_at = (it.get("pull_request") or {}).get("merged_at") or it.get("closed_at")
+        if not merged_at:
+            raise RuntimeError(f"no merge time for {key}")
+        rows_by_key[key] = {"owner": owner, "repo": repo, "num": num, "stars": stars, "fix": fix,
+                            "merged_at": merged_at}
 
     rows = sorted(
         rows_by_key.values(),
@@ -247,18 +311,20 @@ def main(argv):
         return 0
 
     save_fixes(fixes)
+    save_merge_dates(rows)
 
-    text = README.read_text()
+    text = README.read_text(encoding="utf-8")
     text = replace_between_markers(text, table_body)
     text = update_counts(text, merged_count, project_count)
-    README.write_text(text)
+    build_assets.write(README, text)
 
     for path in sorted(ASSETS.glob("*.svg")):
-        svg = path.read_text()
-        svg = update_counts(svg, merged_count, project_count)
-        path.write_text(svg)
+        svg = path.read_text(encoding="utf-8")
+        build_assets.write(path, update_counts(svg, merged_count, project_count))
 
+    chart = build_assets.write_charts()  # after the README write: it sets the chart's alt text there
     print(f"merged_count={merged_count} project_count={project_count}")
+    print(f"chart: {chart['label']}")
     return 0
 
 

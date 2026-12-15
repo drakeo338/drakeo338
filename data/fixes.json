@@ -14,6 +14,7 @@
   "HKUDS/DeepTutor#1992": "Scope Codex prompt cache key to the conversation and send session-id",
   "HKUDS/DeepTutor#2000": "Show the picked option's text next to its letter in the grade seed",
   "Harry-kp/vortix#361": "Add h/l as panel-nav aliases to help and docs",
+  "KnowifyLab/Understand-Anything#728": "Resolve `from . import NAME` to the package __init__.py",
   "LargeModGames/spotatui#648": "Show the rebound key in on-screen hints, not the default",
   "LargeModGames/spotatui#744": "Add the scroll offset when a click selects a settings row",
   "MHSanaei/3x-ui#6736": "List clients in the detach/attach modals when they mount open",

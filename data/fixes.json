@@ -117,6 +117,7 @@
   "openbq-org/OpenBB#7800": "[BugFix] `openbb-cli`: Make Codegen Names That Start With a Digit or Are Keywords Valid",
   "openclaw/openclaw#161454": "Pass the responding agent to summary model acquisition",
   "opensandbox-group/OpenSandbox#2082": "Skip pause dispatch for an already Paused BatchSandbox",
+  "python/cpython#159307": "Gh-159303: Run asyncio's default exception handler in the task context",
   "qdrant/qdrant#10870": "Fix merge and search with an empty multivector placeholder",
   "qdrant/qdrant#10948": "[AI] fix: Reject renaming an alias to an existing collection name",
   "rclone/rclone#10040": "Webdav: fix Nextcloud public share access by sending X-Requested-With",

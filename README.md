@@ -25,20 +25,20 @@
 | Project | Stars | Fix |
 |---|--:|---|
 | [openclaw/openclaw #161454](https://github.com/openclaw/openclaw/pull/161454) | 396.6k | Pass the responding agent to summary model acquisition |
-| [affaan-m/ECC #3267](https://github.com/affaan-m/ECC/pull/3267) | 326.9k | Honor CLAUDE_CONFIG_DIR for the default agent data home |
-| [affaan-m/ECC #3525](https://github.com/affaan-m/ECC/pull/3525) | 326.9k | Raise on unparseable skill-comply classifier output |
-| [nextlevelbuilder/ui-ux-pro-max-skill #526](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/pull/526) | 167.4k | Keep icon generator from corrupting SVGs or truncating output |
+| [affaan-m/ECC #3267](https://github.com/affaan-m/ECC/pull/3267) | 327.1k | Honor CLAUDE_CONFIG_DIR for the default agent data home |
+| [affaan-m/ECC #3525](https://github.com/affaan-m/ECC/pull/3525) | 327.1k | Raise on unparseable skill-comply classifier output |
+| [nextlevelbuilder/ui-ux-pro-max-skill #526](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/pull/526) | 167.9k | Keep icon generator from corrupting SVGs or truncating output |
 | [harry0703/MoneyPrinterTurbo #1585](https://github.com/harry0703/MoneyPrinterTurbo/pull/1585) | 150.4k | Require --video-materials for the local video source |
-| [debpalash/VoiceStudio #2174](https://github.com/debpalash/VoiceStudio/pull/2174) | 134.2k | Name every Kokoro language from the installed table |
-| [debpalash/VoiceStudio #2444](https://github.com/debpalash/VoiceStudio/pull/2444) | 134.2k | Say a long reference is too long when no speech-to-text model is installed |
+| [debpalash/VoiceStudio #2174](https://github.com/debpalash/VoiceStudio/pull/2174) | 134.4k | Name every Kokoro language from the installed table |
+| [debpalash/VoiceStudio #2444](https://github.com/debpalash/VoiceStudio/pull/2444) | 134.4k | Say a long reference is too long when no speech-to-text model is installed |
 | [thedotmack/claude-mem #4767](https://github.com/thedotmack/claude-mem/pull/4767) | 123.9k | Show help for install, update, uninstall and other action verbs instead of running them |
 | [thedotmack/claude-mem #4879](https://github.com/thedotmack/claude-mem/pull/4879) | 123.9k | Skip V2 setup when the context has no checkout directory |
-| [mrdoob/three.js #34729](https://github.com/mrdoob/three.js/pull/34729) | 122.1k | WebGLBackend: Fix clear() with a disabled color write mask. |
-| [mui/material-ui #49481](https://github.com/mui/material-ui/pull/49481) | 99.5k | [material-ui] Fix `theme.vars` types for zIndex, opacity and action opacities |
+| [mrdoob/three.js #34729](https://github.com/mrdoob/three.js/pull/34729) | 122.2k | WebGLBackend: Fix clear() with a disabled color write mask. |
+| [mui/material-ui #49481](https://github.com/mui/material-ui/pull/49481) | 99.6k | [material-ui] Fix `theme.vars` types for zIndex, opacity and action opacities |
 | [tailwindlabs/tailwindcss #20569](https://github.com/tailwindlabs/tailwindcss/pull/20569) | 99.3k | Use `margin-trim: block` in the `@property` fallback detection |
 | [KnowifyLab/Understand-Anything #728](https://github.com/KnowifyLab/Understand-Anything/pull/728) | 97.4k | Resolve `from . import NAME` to the package __init__.py |
-| [rtk-ai/rtk #4356](https://github.com/rtk-ai/rtk/pull/4356) | 90.8k | Match namespaced bash tool name in the Vibe hook |
-| [OpenMontageInc/OpenMontage #773](https://github.com/OpenMontageInc/OpenMontage/pull/773) | 90.5k | Reject unusable ffprobe duration when fading out a track |
+| [rtk-ai/rtk #4356](https://github.com/rtk-ai/rtk/pull/4356) | 90.9k | Match namespaced bash tool name in the Vibe hook |
+| [OpenMontageInc/OpenMontage #773](https://github.com/OpenMontageInc/OpenMontage/pull/773) | 90.6k | Reject unusable ffprobe duration when fading out a track |
 | [unclecode/crawl4ai #2329](https://github.com/unclecode/crawl4ai/pull/2329) | 89.3k | Keep a space where a whitespace-only element is removed |
 | [unclecode/crawl4ai #2339](https://github.com/unclecode/crawl4ai/pull/2339) | 89.3k | Count queued next-level URLs against max_pages in BFS |
 | [bytedance/deer-flow #7037](https://github.com/bytedance/deer-flow/pull/7037) | 86.7k | Screen web_search result URLs in every provider |
@@ -49,25 +49,25 @@
 | [headroomlabs-ai/headroom #3944](https://github.com/headroomlabs-ai/headroom/pull/3944) | 82.5k | Keep the upstream 4xx status on send_message errors |
 | [headroomlabs-ai/headroom #4308](https://github.com/headroomlabs-ai/headroom/pull/4308) | 82.5k | Route /v1/models to the x-headroom-base-url upstream |
 | [headroomlabs-ai/headroom #4445](https://github.com/headroomlabs-ai/headroom/pull/4445) | 82.5k | Pass RUNTIME_HOME=/root for root bake targets |
-| [Fission-AI/OpenSpec #2028](https://github.com/Fission-AI/OpenSpec/pull/2028) | 77.6k | Find spec and design artifacts by output path |
-| [Fission-AI/OpenSpec #2052](https://github.com/Fission-AI/OpenSpec/pull/2052) | 77.6k | Allow symlinked openspec/changes and specs |
+| [Fission-AI/OpenSpec #2028](https://github.com/Fission-AI/OpenSpec/pull/2028) | 77.7k | Find spec and design artifacts by output path |
+| [Fission-AI/OpenSpec #2052](https://github.com/Fission-AI/OpenSpec/pull/2052) | 77.7k | Allow symlinked openspec/changes and specs |
 | [nestjs/nest #17972](https://github.com/nestjs/nest/pull/17972) | 77.4k | Keep grpc response errors out of the request stream |
 | [python/cpython #159307](https://github.com/python/cpython/pull/159307) | 76.9k | Gh-159303: Run asyncio's default exception handler in the task context |
 | [openbq-org/OpenBB #7800](https://github.com/openbq-org/OpenBB/pull/7800) | 76.8k | [BugFix] `openbb-cli`: Make Codegen Names That Start With a Digit or Are Keywords Valid |
 | [apache/superset #44866](https://github.com/apache/superset/pull/44866) | 76.1k | Stop update_me setting self-referential changed_by_fk |
-| [hindsightai/hindsight #4752](https://github.com/hindsightai/hindsight/pull/4752) | 75.9k | Build the Anthropic client's timeout with anthropic.Timeout |
+| [hindsightai/hindsight #4752](https://github.com/hindsightai/hindsight/pull/4752) | 76k | Build the Anthropic client's timeout with anthropic.Timeout |
 | [strapi/strapi #28017](https://github.com/strapi/strapi/pull/28017) | 73.6k | Unhandled rejection when an entry event fails to emit after commit |
 | [moby/moby #53921](https://github.com/moby/moby/pull/53921) | 72.5k | Don't fail container list when size lookup fails |
 | [docling-project/docling #4476](https://github.com/docling-project/docling/pull/4476) | 72.3k | Let the extension pick between OLE2 legacy Office formats |
 | [cline/cline #14520](https://github.com/cline/cline/pull/14520) | 72.3k | Stop billing image base64 payloads at CHARS_PER_TOKEN |
 | [code-yeongyu/oh-my-openagent #9242](https://github.com/code-yeongyu/oh-my-openagent/pull/9242) | 71.6k | Sandbox OMO_MEMORY_HOME in isolatedChildEnv |
 | [code-yeongyu/oh-my-openagent #9674](https://github.com/code-yeongyu/oh-my-openagent/pull/9674) | 71.6k | Ignore shards created before the test process started |
-| [HKUDS/DeepTutor #1992](https://github.com/HKUDS/DeepTutor/pull/1992) | 68.8k | Scope Codex prompt cache key to the conversation and send session-id |
-| [HKUDS/DeepTutor #2000](https://github.com/HKUDS/DeepTutor/pull/2000) | 68.8k | Show the picked option's text next to its letter in the grade seed |
+| [HKUDS/DeepTutor #1992](https://github.com/HKUDS/DeepTutor/pull/1992) | 68.9k | Scope Codex prompt cache key to the conversation and send session-id |
+| [HKUDS/DeepTutor #2000](https://github.com/HKUDS/DeepTutor/pull/2000) | 68.9k | Show the picked option's text next to its letter in the grade seed |
 | [tw93/Pake #1393](https://github.com/tw93/Pake/pull/1393) | 64.7k | Set `StartupWMClass` so Linux docks match the window to its launcher |
 | [rclone/rclone #10040](https://github.com/rclone/rclone/pull/10040) | 61.9k | Webdav: fix Nextcloud public share access by sending X-Requested-With |
-| [multica-ai/multica #8967](https://github.com/multica-ai/multica/pull/8967) | 61.4k | MUL-7816 fix(taskfailure): classify a 403 usage limit as provider quota, not auth |
-| [multica-ai/multica #9018](https://github.com/multica-ai/multica/pull/9018) | 61.4k | MUL-7847 fix(task): comment terminal failure on issue when sweeper fails task |
+| [multica-ai/multica #8967](https://github.com/multica-ai/multica/pull/8967) | 61.5k | MUL-7816 fix(taskfailure): classify a 403 usage limit as provider quota, not auth |
+| [multica-ai/multica #9018](https://github.com/multica-ai/multica/pull/9018) | 61.5k | MUL-7847 fix(task): comment terminal failure on issue when sweeper fails task |
 | [MemPalace/mempalace #2628](https://github.com/MemPalace/mempalace/pull/2628) | 61.1k | Retry a readonly quick_check refusal on a writable connection |
 | [TryGhost/Ghost #31511](https://github.com/TryGhost/Ghost/pull/31511) | 56.1k | Fixed uncomping a member not cancelling their complimentary subscription |
 | [CherryHQ/cherry-studio #21979](https://github.com/CherryHQ/cherry-studio/pull/21979) | 54.7k | Apply backpressure instead of aborting at the queued-bytes cap |
@@ -87,9 +87,9 @@
 | [solidjs/solid #3730](https://github.com/solidjs/solid/pull/3730) | 37.2k | Exit raw text mode after a self-closing raw text element |
 | [MetaCubeX/mihomo #3283](https://github.com/MetaCubeX/mihomo/pull/3283) | 36.9k | Keep fake-ip allocation state when cloning the pool on reload |
 | [dgtlmoon/changedetection.io #4495](https://github.com/dgtlmoon/changedetection.io/pull/4495) | 36.6k | Restock: don't blame stock data when restock detection is off |
-| [qdrant/qdrant #10870](https://github.com/qdrant/qdrant/pull/10870) | 36.1k | Fix merge and search with an empty multivector placeholder |
-| [qdrant/qdrant #10948](https://github.com/qdrant/qdrant/pull/10948) | 36.1k | [AI] fix: Reject renaming an alias to an existing collection name |
-| [t8y2/dbx #10275](https://github.com/t8y2/dbx/pull/10275) | 34.3k | Suggest columns inside select-list function calls (Fixes #10170) |
+| [qdrant/qdrant #10870](https://github.com/qdrant/qdrant/pull/10870) | 36.2k | Fix merge and search with an empty multivector placeholder |
+| [qdrant/qdrant #10948](https://github.com/qdrant/qdrant/pull/10948) | 36.2k | [AI] fix: Reject renaming an alias to an existing collection name |
+| [t8y2/dbx #10275](https://github.com/t8y2/dbx/pull/10275) | 34.4k | Suggest columns inside select-list function calls (Fixes #10170) |
 | [dream-num/univer #7744](https://github.com/dream-num/univer/pull/7744) | 32.7k | Reposition help card as formula text grows |
 | [floci-io/floci #5119](https://github.com/floci-io/floci/pull/5119) | 32.7k | Accept parameter names that start with a digit |
 | [floci-io/floci #5120](https://github.com/floci-io/floci/pull/5120) | 32.7k | Reject an ExecuteStatement response over 1 MiB |
@@ -104,7 +104,7 @@
 | [valkey-io/valkey #4941](https://github.com/valkey-io/valkey/pull/4941) | 28.1k | Skip post-snapshot keys when expediting for MOVE and COPY in forkless BGSAVE |
 | [mihomo-party-org/clash-party #2248](https://github.com/mihomo-party-org/clash-party/pull/2248) | 27.7k | Retry admin privilege check on timeout instead of caching false |
 | [angular/angular-cli #34400](https://github.com/angular/angular-cli/pull/34400) | 27k | Add integrity metadata for all initial chunks beyond the module preload limit |
-| [lvgl/lvgl #10850](https://github.com/lvgl/lvgl/pull/10850) | 25.4k | Validate kerning classes in the binary font loader |
+| [lvgl/lvgl #10850](https://github.com/lvgl/lvgl/pull/10850) | 25.5k | Validate kerning classes in the binary font loader |
 | [eosphoros-ai/DB-GPT #3264](https://github.com/eosphoros-ai/DB-GPT/pull/3264) | 20.4k | Connector confirm endpoints now require the API key |
 | [gfx-rs/wgpu #10458](https://github.com/gfx-rs/wgpu/pull/10458) | 18.9k | [naga wgsl-in] Reject loads of types that contain atomics |
 | [Automattic/harper #4450](https://github.com/Automattic/harper/pull/4450) | 18.6k | Don't insert a space between ¥ and the amount |
@@ -186,7 +186,7 @@
 | [reticlehq/reticle #1381](https://github.com/reticlehq/reticle/pull/1381) | 1.4k | Keep the lease marker across a server redirect (#1352) |
 | [reticlehq/reticle #1382](https://github.com/reticlehq/reticle/pull/1382) | 1.4k | Read gate and watch coverage per flow, not from the newest run |
 | [reticlehq/reticle #1605](https://github.com/reticlehq/reticle/pull/1605) | 1.4k | Gate names flows without sources instead of claiming nothing drove the file |
-| [desplega-ai/agent-swarm #1652](https://github.com/desplega-ai/agent-swarm/pull/1652) | 1.2k | Accept the dsh provider in PricingProviderSchema |
+| [desplega-ai/agent-swarm #1652](https://github.com/desplega-ai/agent-swarm/pull/1652) | 1.3k | Accept the dsh provider in PricingProviderSchema |
 | [rust-fuzz/arbitrary #242](https://github.com/rust-fuzz/arbitrary/pull/242) | 892 | Move `derive_arbitrary` to syn 3 and raise the MSRV to 1.71 |
 | [bazelbuild/rules_rust #4282](https://github.com/bazelbuild/rules_rust/pull/4282) | 863 | Set the Apple deployment target for rustc from the linker args |
 | [Harry-kp/vortix #361](https://github.com/Harry-kp/vortix/pull/361) | 822 | Add h/l as panel-nav aliases to help and docs |
@@ -195,11 +195,11 @@
 | [apmantza/pi-lens #3486](https://github.com/apmantza/pi-lens/pull/3486) | 567 | Mark late auxiliary coverage at notify time, not at ceiling expiry |
 | [apmantza/pi-lens #3643](https://github.com/apmantza/pi-lens/pull/3643) | 567 | Match latency report by path, not length delta (closes #3642) |
 | [apmantza/pi-lens #3997](https://github.com/apmantza/pi-lens/pull/3997) | 567 | Resolve path arguments through one resolver (closes #3988) |
-| [Cotal-AI/Cotal #2252](https://github.com/Cotal-AI/Cotal/pull/2252) | 436 | Forward observe through the worker bridge |
-| [Cotal-AI/Cotal #2657](https://github.com/Cotal-AI/Cotal/pull/2657) | 436 | Wait briefly for a held extension lock before refusing a load |
-| [Cotal-AI/Cotal #2668](https://github.com/Cotal-AI/Cotal/pull/2668) | 436 | Report the last probe outcome when detached readiness times out |
-| [Cotal-AI/Cotal #2694](https://github.com/Cotal-AI/Cotal/pull/2694) | 436 | Read the deregister issuance gate through core's reader |
-| [Cotal-AI/Cotal #4080](https://github.com/Cotal-AI/Cotal/pull/4080) | 436 | Ignore a model check that settles after teardown |
+| [Cotal-AI/Cotal #2252](https://github.com/Cotal-AI/Cotal/pull/2252) | 437 | Forward observe through the worker bridge |
+| [Cotal-AI/Cotal #2657](https://github.com/Cotal-AI/Cotal/pull/2657) | 437 | Wait briefly for a held extension lock before refusing a load |
+| [Cotal-AI/Cotal #2668](https://github.com/Cotal-AI/Cotal/pull/2668) | 437 | Report the last probe outcome when detached readiness times out |
+| [Cotal-AI/Cotal #2694](https://github.com/Cotal-AI/Cotal/pull/2694) | 437 | Read the deregister issuance gate through core's reader |
+| [Cotal-AI/Cotal #4080](https://github.com/Cotal-AI/Cotal/pull/4080) | 437 | Ignore a model check that settles after teardown |
 | [selimfirat/pysad #213](https://github.com/selimfirat/pysad/pull/213) | 328 | Accept plain lists in PYODScoreEnsembler.transform_partial |
 | [StellarTickets/backend #322](https://github.com/StellarTickets/backend/pull/322) | 0 | Normalize email to lowercase on register and login |
 <!-- merged:end -->

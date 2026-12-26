@@ -2,7 +2,7 @@
   <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/card-dark-m.svg">
   <source media="(max-width: 640px)" srcset="assets/card-light-m.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-dark.svg">
-  <img alt="Y.B. (drakeo338). 178 open-source fixes merged into 105 projects, including LangChain OpenWiki, MapLibre GL JS, Tencent BrowserSkill, Bazel rules_rust, Pake, VoiceStudio, Hindsight and DB-GPT. In memory of Drakeo the Ruler (1993-2021)." src="assets/card-light.svg" width="100%">
+  <img alt="Y.B. (drakeo338). 178 open-source fixes merged into 105 projects, including LangChain OpenWiki, MapLibre GL JS, Tencent BrowserSkill, Bazel rules_rust, Pake, VoiceStudio, Hindsight and DB-GPT." src="assets/card-light.svg" width="100%">
 </picture>
 
 <picture>
@@ -210,5 +210,3 @@
   <source media="(prefers-color-scheme: dark)" srcset="assets/chart-dark.svg">
   <img alt="Chart: 178 merged fixes in 105 projects since Sep 2026. Running total by month: Sep 2026 59, Oct 2026 168, Nov 2026 174, Dec 2026 178." src="assets/chart-light.svg" width="100%">
 </picture>
-
-<p align="center"><sub>In memory of Drakeo the Ruler (1993-2021)</sub></p>

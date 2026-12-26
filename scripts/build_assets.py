@@ -181,7 +181,7 @@ def card(pal, prs, projects, mobile=False):
     title = (
         f"Y.B. (drakeo338). {prs} open-source fixes merged into {projects} projects, "
         "including LangChain OpenWiki, MapLibre GL JS, Tencent BrowserSkill, Bazel rules_rust, "
-        "Pake, VoiceStudio, Hindsight and DB-GPT. In memory of Drakeo the Ruler (1993-2021)."
+        "Pake, VoiceStudio, Hindsight and DB-GPT."
     )
     if mobile:
         px, py, pw, ph = 24, 24, 432, 236
@@ -211,7 +211,6 @@ def card(pal, prs, projects, mobile=False):
         f".fact{{font-size:14px;font-weight:700;fill:{pal['text']};}}"
         f".tag{{font-size:11px;fill:{pal['faint']};letter-spacing:.06em;}}"
         f".foot{{font-size:12px;fill:{pal['faint']};}}"
-        f".memo{{font-size:12px;font-style:italic;fill:{pal['faint']};}}"
     )
 
     o = [
@@ -275,7 +274,6 @@ def card(pal, prs, projects, mobile=False):
             f'<rect x="{cx}" y="{fy}" width="432" height="44" rx="12" fill="{pal["surface"]}" stroke="{pal["border"]}"/>',
             f'<text class="fact" x="{cx + 16}" y="{fy + 28}">CompTIA Security+</text>',
             f'<text class="foot" x="{cx}" y="{H - 40}">yb@drakeo338 · younesberiane.github.io</text>',
-            f'<text class="memo" x="{cx}" y="{H - 20}">In memory of Drakeo the Ruler (1993-2021)</text>',
         ]
     else:
         cx = 396
@@ -302,7 +300,6 @@ def card(pal, prs, projects, mobile=False):
             f'<text class="fact" x="{tx + 16}" y="{ty + 33}">CompTIA Security+</text>',
             f'<text class="lbl" x="{tx + 16}" y="{ty + 51}">CERTIFICATION</text>',
             f'<text class="foot" x="36" y="{H - 16}">yb@drakeo338 · younesberiane.github.io</text>',
-            f'<text class="memo" x="{W - 36}" y="{H - 16}" text-anchor="end">In memory of Drakeo the Ruler (1993-2021)</text>',
         ]
     o.append("</svg>")
     return "\n".join(o) + "\n"

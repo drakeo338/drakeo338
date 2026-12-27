@@ -1,7 +1,7 @@
 {
-  "ArcReel/ArcReel#2787": "\u4e3a Gemini 3.1 Flash Lite \u4e0e Qwen3.6 Plus / Flash \u58f0\u660e\u56fe\u7247\u7406\u89e3\u80fd\u529b",
+  "ArcReel/ArcReel#2787": "为 Gemini 3.1 Flash Lite 与 Qwen3.6 Plus / Flash 声明图片理解能力",
   "ArcReel/ArcReel#2927": "Reject inline base64 that does not decode to PNG, JPEG or WebP",
-  "Automattic/harper#4450": "Don't insert a space between \u00a5 and the amount",
+  "Automattic/harper#4450": "Don't insert a space between ¥ and the amount",
   "CherryHQ/cherry-studio#21979": "Apply backpressure instead of aborting at the queued-bytes cap",
   "Cotal-AI/Cotal#2252": "Forward observe through the worker bridge",
   "Cotal-AI/Cotal#2657": "Wait briefly for a held extension lock before refusing a load",
@@ -83,7 +83,7 @@
   "floci-io/floci#6056": "Hold an ACM certificate in use while a listener serves it",
   "fyne-io/fyne#6574": "Fix external tree binding ignoring changes to ids on Reload",
   "gfx-rs/wgpu#10458": "[naga wgsl-in] Reject loads of types that contain atomics",
-  "gofiber/fiber#4728": "\ud83d\udc1b bug: reject static partial wildcard matches that cross a path segment boundary",
+  "gofiber/fiber#4728": "🐛 bug: reject static partial wildcard matches that cross a path segment boundary",
   "google/langextract#577": "Stop dict_to_annotated_document from mutating its input",
   "harry0703/MoneyPrinterTurbo#1585": "Require --video-materials for the local video source",
   "headroomlabs-ai/headroom#3944": "Keep the upstream 4xx status on send_message errors",

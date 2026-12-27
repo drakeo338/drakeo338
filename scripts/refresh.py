@@ -1,34 +1,24 @@
 #!/usr/bin/env python3
-"""Refresh the "Merged upstream" table and the fix counts in this profile.
+"""Refresh the fix table and the two counts in this profile's README.md.
 
-Searches for merged pull requests authored by drakeo338, drops any PR opened
-in a repo drakeo338 owns, fetches each remaining repo's star count, and
-regenerates the "Merged upstream" table in README.md between the
-<!-- merged:start --> / <!-- merged:end --> markers, sorted by star count
-descending.
+Searches for merged pull requests authored by drakeo338, drops any opened in a
+repo drakeo338 owns, fetches each remaining repo's star count, and rewrites the
+table between the <!-- merged:start --> / <!-- merged:end --> markers, sorted
+by star count descending. The counts in "N projects have accepted at least one"
+and "All N accepted fixes in M projects" are updated to match.
 
-The hand-written "Fix" column text for each PR lives in data/fixes.json,
-keyed "owner/repo#N". An existing entry is left alone. A PR that is not in
-the file yet gets an initial fix text derived from its own title (any
-conventional-commit prefix such as "fix(engine): " is stripped and the first
-letter is capitalised), and that entry is written back to data/fixes.json so
-it can be hand-edited afterwards.
+The text of a row is the plain English sentence written for the portfolio
+(younesberiane/younesberiane.github.io, assets/fixes.json). A copy is kept in
+data/plain.json, so the table stays complete when that file cannot be read.
+Without such a sentence the row shows the title in data/fixes.json, keyed
+"owner/repo#N": an existing entry is left alone, a new PR gets one derived from
+its own title. The portfolio reads its list of PRs from data/fixes.json.
 
 GitHub search sometimes leaves out a merged PR, so every PR in data/fixes.json
 that the search did not return is also read directly (GET
 /repos/{owner}/{repo}/pulls/{n}) and kept if it was merged. One that is gone
 (404) stays out, and one whose repo was renamed is counted once, under the new
-name.
-
-The fix counts embedded in README.md's image alt text and in every SVG under
-assets/ ("N open-source fixes merged into M projects", "M projects (N PRs)",
-and the tile numbers marked class="n-prs" / class="n-projects") are updated
-to match. scripts/build_assets.py regenerates those SVGs from scratch.
-
-The merge time of every PR in the table is written to data/merge_dates.json
-(keyed "owner/repo#N", rewritten in full on each run), and the all-time
-running-total chart (assets/chart-*.svg) and its alt text in README.md are
-redrawn from it with build_assets.write_charts().
+name. data/merge_dates.json holds the merge time of every PR in the table.
 
 Usage:
     GH_TOKEN=... python3 scripts/refresh.py [--dry-run]
@@ -47,17 +37,15 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
-sys.dont_write_bytecode = True  # no scripts/__pycache__ for the workflow's `git add -A` to pick up
-import build_assets  # noqa: E402  (same folder: draws the running-total chart)
-
 ROOT = Path(__file__).resolve().parent.parent
 README = ROOT / "README.md"
 FIXES = ROOT / "data" / "fixes.json"
-MERGE_DATES = build_assets.DATES  # data/merge_dates.json
-ASSETS = ROOT / "assets"  # every SVG in here gets its counts rewritten
+PLAIN = ROOT / "data" / "plain.json"
+MERGE_DATES = ROOT / "data" / "merge_dates.json"
 
 OWNER = "drakeo338"
 API = "https://api.github.com"
+SENTENCES = "https://raw.githubusercontent.com/younesberiane/younesberiane.github.io/main/assets/fixes.json"
 MARK_START = "<!-- merged:start -->"
 MARK_END = "<!-- merged:end -->"
 
@@ -68,17 +56,26 @@ CONVENTIONAL_TYPES = (
     r"style|revert|improvement)"
 )
 PREFIX_RE = re.compile(rf"^{CONVENTIONAL_TYPES}(\([^)]*\))?!?:\s*", re.IGNORECASE)
-COUNT_RE = re.compile(r"\d+ open-source fixes merged into \d+ projects")
-PROJECTS_PRS_RE = re.compile(r"\d+ projects \(\d+ PRs\)")
-N_PRS_RE = re.compile(r'(class="n-prs">)\d+(<)')
-N_PROJECTS_RE = re.compile(r'(class="n-projects">)\d+(<)')
 PR_URL_RE = re.compile(r"^https://github\.com/([^/]+)/([^/]+)/pull/(\d+)$")
-README_ROW_RE = re.compile(
-    r"^\|\s*\[([^/\]]+)/([^\]#]+?)\s*#(\d+)\]\([^)]*\)\s*\|\s*[^|]+\|\s*(.+?)\s*\|\s*$"
-)
-TABLE_BLOCK_RE = re.compile(
-    r"(### Merged upstream\n\n)(\|.*\|\n)(\|[-: |]+\|\n)((?:\|.*\|\n?)*)"
-)
+TABLE_RE = re.compile(re.escape(MARK_START) + r".*?" + re.escape(MARK_END), re.S)
+PROJECTS_RE = re.compile(r"\d+ projects have accepted at least one")
+ALL_RE = re.compile(r"All \d+ accepted fixes in \d+ projects")
+
+
+def write(path, text):
+    """UTF-8 with LF line ends, as on the Linux runner; an unchanged file is left alone."""
+    if path.exists() and path.read_text(encoding="utf-8") == text:
+        return
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(text, encoding="utf-8", newline="\n")
+
+
+def load(path):
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+
+
+def save(path, data):
+    write(path, json.dumps(data, indent=2, sort_keys=True, ensure_ascii=False) + "\n")
 
 
 def api_get(path, params=None):
@@ -173,6 +170,18 @@ def missed_by_search(items, fixes):
     return found
 
 
+def plain_sentences():
+    """The portfolio's English sentences, keyed "owner/repo#N"; the copy in data/ when it cannot be read."""
+    plain = load(PLAIN)
+    try:
+        with urllib.request.urlopen(SENTENCES, timeout=30) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+        plain.update({k: v[1] for k, v in data.items() if isinstance(v, list) and len(v) > 1 and v[1]})
+    except (OSError, ValueError) as e:  # URLError and timeouts are OSErrors
+        print(f"warning: using data/plain.json, the portfolio's sentences could not be read: {e}", file=sys.stderr)
+    return plain
+
+
 def format_stars(n):
     if n >= 1000:
         v = n / 1000.0
@@ -193,66 +202,21 @@ def strip_conventional_prefix(title):
     return title
 
 
-def load_fixes():
-    if FIXES.exists():
-        return json.loads(FIXES.read_text(encoding="utf-8"))
-    return {}
-
-
-def save_fixes(fixes):
-    FIXES.parent.mkdir(parents=True, exist_ok=True)
-    build_assets.write(FIXES, json.dumps(fixes, indent=2, sort_keys=True) + "\n")
-
-
-def save_merge_dates(rows):
-    """Merge time of every PR in the table, the data the running-total chart is drawn from."""
-    dates = {f"{r['owner']}/{r['repo']}#{r['num']}": r["merged_at"] for r in rows}
-    build_assets.write(MERGE_DATES, json.dumps(dates, indent=2, sort_keys=True) + "\n")
-
-
-def seed_fixes_from_readme(fixes):
-    """First run only: pick up the hand-written fix text already in README.md."""
-    if not README.exists():
-        return fixes
-    for line in README.read_text(encoding="utf-8").splitlines():
-        m = README_ROW_RE.match(line.strip())
-        if not m:
-            continue
-        owner, repo, num, fix = m.groups()
-        key = f"{owner}/{repo.strip()}#{num}"
-        if key not in fixes:
-            fixes[key] = fix.strip()
-    return fixes
-
-
 def build_table(rows):
-    lines = ["| Project | Stars | Fix |", "|---|--:|---|"]
+    lines = ["| Project | Stars | What it fixes |", "|---|--:|---|"]
     for r in rows:
         full = f"{r['owner']}/{r['repo']}"
         link = f"https://github.com/{full}/pull/{r['num']}"
-        lines.append(f"| [{full} #{r['num']}]({link}) | {format_stars(r['stars'])} | {r['fix']} |")
+        text = " ".join(r["text"].split()).replace("|", "\\|")
+        lines.append(f"| [{full} #{r['num']}]({link}) | {format_stars(r['stars'])} | {text} |")
     return "\n".join(lines) + "\n"
 
 
-def replace_between_markers(text, table_body):
-    block = f"{MARK_START}\n{table_body}{MARK_END}"
-    marker_re = re.compile(re.escape(MARK_START) + r".*?" + re.escape(MARK_END), re.S)
-    if marker_re.search(text):
-        return marker_re.sub(lambda _m: block, text, count=1)
-
-    if TABLE_BLOCK_RE.search(text):
-        return TABLE_BLOCK_RE.sub(lambda m: m.group(1) + block + "\n", text, count=1)
-
-    # Neither markers nor an existing table: append a new section.
-    sep = "" if text.endswith("\n\n") else ("\n" if text.endswith("\n") else "\n\n")
-    return text + f"{sep}### Merged upstream\n\n{block}\n"
-
-
-def update_counts(text, merged_count, project_count):
-    text = COUNT_RE.sub(f"{merged_count} open-source fixes merged into {project_count} projects", text)
-    text = PROJECTS_PRS_RE.sub(f"{project_count} projects ({merged_count} PRs)", text)
-    text = N_PRS_RE.sub(lambda m: f"{m.group(1)}{merged_count}{m.group(2)}", text)
-    text = N_PROJECTS_RE.sub(lambda m: f"{m.group(1)}{project_count}{m.group(2)}", text)
+def once(pattern, new, text):
+    """Replace the one place where pattern stands. A README without it is a mistake, not a case to guess at."""
+    text, n = pattern.subn(lambda _m: new, text)
+    if n != 1:
+        raise RuntimeError(f"README.md: expected {pattern.pattern!r} once, found it {n} times")
     return text
 
 
@@ -262,10 +226,8 @@ def main(argv):
     if not TOKEN:
         print("warning: no GITHUB_TOKEN/GH_TOKEN set; using unauthenticated, rate-limited requests", file=sys.stderr)
 
-    first_run = not FIXES.exists()
-    fixes = load_fixes()
-    if first_run:
-        fixes = seed_fixes_from_readme(fixes)
+    fixes = load(FIXES)
+    plain = plain_sentences()
 
     items = search_merged_prs(OWNER)
     items += missed_by_search(items, fixes)
@@ -282,49 +244,40 @@ def main(argv):
         full = f"{owner}/{repo}"
         key = f"{full}#{num}"
         if full not in star_cache:
-            repo_data = api_get(f"/repos/{full}")
-            star_cache[full] = repo_data.get("stargazers_count", 0)
-        stars = star_cache[full]
-        if key in fixes:
-            fix = fixes[key]
-        else:
-            fix = strip_conventional_prefix(it.get("title", "")) or it.get("title", "")
-            fixes[key] = fix
+            star_cache[full] = api_get(f"/repos/{full}").get("stargazers_count", 0)
+        if key not in fixes:
+            fixes[key] = strip_conventional_prefix(it.get("title", "")) or it.get("title", "")
         merged_at = (it.get("pull_request") or {}).get("merged_at") or it.get("closed_at")
         if not merged_at:
             raise RuntimeError(f"no merge time for {key}")
-        rows_by_key[key] = {"owner": owner, "repo": repo, "num": num, "stars": stars, "fix": fix,
-                            "merged_at": merged_at}
+        rows_by_key[key] = {"owner": owner, "repo": repo, "num": num, "stars": star_cache[full],
+                            "text": plain.get(key) or fixes[key], "merged_at": merged_at}
+
+    if not rows_by_key:
+        raise RuntimeError("GitHub returned no merged PR: the README is left as it is")
 
     rows = sorted(
         rows_by_key.values(),
         key=lambda r: (-r["stars"], r["owner"].lower(), r["repo"].lower(), r["num"]),
     )
-
     merged_count = len(rows)
     project_count = len({f"{r['owner']}/{r['repo']}" for r in rows})
-    table_body = build_table(rows)
-
-    if dry_run:
-        print(table_body)
-        print(f"merged_count={merged_count} project_count={project_count}")
-        return 0
-
-    save_fixes(fixes)
-    save_merge_dates(rows)
 
     text = README.read_text(encoding="utf-8")
-    text = replace_between_markers(text, table_body)
-    text = update_counts(text, merged_count, project_count)
-    build_assets.write(README, text)
+    text = once(TABLE_RE, f"{MARK_START}\n{build_table(rows)}{MARK_END}", text)
+    text = once(PROJECTS_RE, f"{project_count} projects have accepted at least one", text)
+    text = once(ALL_RE, f"All {merged_count} accepted fixes in {project_count} projects", text)
 
-    for path in sorted(ASSETS.glob("*.svg")):
-        svg = path.read_text(encoding="utf-8")
-        build_assets.write(path, update_counts(svg, merged_count, project_count))
-
-    chart = build_assets.write_charts()  # after the README write: it sets the chart's alt text there
-    print(f"merged_count={merged_count} project_count={project_count}")
-    print(f"chart: {chart['label']}")
+    if dry_run:
+        print(text)
+    else:
+        save(FIXES, fixes)
+        save(PLAIN, plain)
+        save(MERGE_DATES, {f"{r['owner']}/{r['repo']}#{r['num']}": r["merged_at"] for r in rows})
+        write(README, text)
+    without = sorted(k for k in rows_by_key if k not in plain)
+    print(f"merged_count={merged_count} project_count={project_count} without a plain sentence: {without or 'none'}",
+          file=sys.stderr)
     return 0
 
 

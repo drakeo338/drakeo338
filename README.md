@@ -45,7 +45,7 @@ One agent takes a problem reported in an open source project, writes the fix and
 | [openclaw/openclaw #161454](https://github.com/openclaw/openclaw/pull/161454) | 396.9k | With several AI agents, the summary before speech failed and the spoken reply was cut short. |
 | [affaan-m/ECC #3267](https://github.com/affaan-m/ECC/pull/3267) | 329.9k | A settings folder chosen by the user was ignored and data went elsewhere. |
 | [affaan-m/ECC #3525](https://github.com/affaan-m/ECC/pull/3525) | 329.9k | An unreadable evaluation gave a 0% score instead of reporting an error. |
-| [nextlevelbuilder/ui-ux-pro-max-skill #526](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/pull/526) | 173.3k | The icon generator damaged some drawings and cut detailed icons off before the end. |
+| [nextlevelbuilder/ui-ux-pro-max-skill #526](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/pull/526) | 173.4k | The icon generator damaged some drawings and cut detailed icons off before the end. |
 | [harry0703/MoneyPrinterTurbo #1585](https://github.com/harry0703/MoneyPrinterTurbo/pull/1585) | 151k | With no video folder given, the tool still ran the command, which failed. |
 | [debpalash/VoiceStudio #2174](https://github.com/debpalash/VoiceStudio/pull/2174) | 136.2k | British English was refused for the voice when it was given by name. |
 | [debpalash/VoiceStudio #2444](https://github.com/debpalash/VoiceStudio/pull/2444) | 136.2k | For a voice sample that was too long, the error message asked for a transcript that would not help. |
@@ -71,7 +71,7 @@ One agent takes a problem reported in an open source project, writes the fix and
 | [Fission-AI/OpenSpec #2052](https://github.com/Fission-AI/OpenSpec/pull/2052) | 77.9k | Archiving was refused when a project folder was a link to another location. |
 | [nestjs/nest #17972](https://github.com/nestjs/nest/pull/17972) | 77.5k | An error sent by the server in its reply also came back as if it came from the client. |
 | [openbq-org/OpenBB #7800](https://github.com/openbq-org/OpenBB/pull/7800) | 77k | The generated code was unusable when a name started with a digit or was a reserved word. |
-| [python/cpython #159307](https://github.com/python/cpython/pull/159307) | 76.9k | When a task failed, the error report lost the information tied to that task. |
+| [python/cpython #159307](https://github.com/python/cpython/pull/159307) | 77k | When a task failed, the error report lost the information tied to that task. |
 | [hindsightai/hindsight #4752](https://github.com/hindsightai/hindsight/pull/4752) | 76.7k | Every request sent to Anthropic failed with a recent version of its library. |
 | [apache/superset #44866](https://github.com/apache/superset/pull/44866) | 76.2k | A user who had edited their profile could no longer be deleted. |
 | [strapi/strapi #28017](https://github.com/strapi/strapi/pull/28017) | 73.7k | A failed event notification after a save stopped the whole program. |

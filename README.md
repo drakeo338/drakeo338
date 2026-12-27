@@ -13,9 +13,9 @@
 
 I'm Younes Beriane, a digital marketing student at Rennes School of Business in France.
 
-**I'm looking for a digital marketing internship from 26 April to 31 August 2027, then an apprenticeship from September 2027.**
+**Available for a digital marketing internship from 26 April to 31 August 2027, then for an apprenticeship from September 2027.**
 
-Je cherche un stage en marketing digital du 26 avril au 31 août 2027, puis une alternance dès septembre 2027.
+Disponible pour un stage en marketing digital du 26 avril au 31 août 2027, puis pour une alternance dès septembre 2027.
 
 [Portfolio](https://younesberiane.github.io) &nbsp; [LinkedIn](https://www.linkedin.com/in/younes-beriane-770267390/) &nbsp; [Email me](mailto:ynsberiane@gmail.com)
 

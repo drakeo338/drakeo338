@@ -43,31 +43,31 @@ One agent takes a problem reported in an open source project, writes the fix and
 | Project | Stars | What it fixes |
 |---|--:|---|
 | [openclaw/openclaw #161454](https://github.com/openclaw/openclaw/pull/161454) | 397.2k | With several AI agents, the summary before speech failed and the spoken reply was cut short. |
-| [affaan-m/ECC #3267](https://github.com/affaan-m/ECC/pull/3267) | 332.8k | A settings folder chosen by the user was ignored and data went elsewhere. |
-| [affaan-m/ECC #3525](https://github.com/affaan-m/ECC/pull/3525) | 332.8k | An unreadable evaluation gave a 0% score instead of reporting an error. |
-| [nextlevelbuilder/ui-ux-pro-max-skill #526](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/pull/526) | 177.5k | The icon generator damaged some drawings and cut detailed icons off before the end. |
+| [affaan-m/ECC #3267](https://github.com/affaan-m/ECC/pull/3267) | 333k | A settings folder chosen by the user was ignored and data went elsewhere. |
+| [affaan-m/ECC #3525](https://github.com/affaan-m/ECC/pull/3525) | 333k | An unreadable evaluation gave a 0% score instead of reporting an error. |
+| [nextlevelbuilder/ui-ux-pro-max-skill #526](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/pull/526) | 177.8k | The icon generator damaged some drawings and cut detailed icons off before the end. |
 | [harry0703/MoneyPrinterTurbo #1585](https://github.com/harry0703/MoneyPrinterTurbo/pull/1585) | 151.7k | With no video folder given, the tool still ran the command, which failed. |
-| [debpalash/VoiceStudio #2174](https://github.com/debpalash/VoiceStudio/pull/2174) | 139k | British English was refused for the voice when it was given by name. |
-| [debpalash/VoiceStudio #2444](https://github.com/debpalash/VoiceStudio/pull/2444) | 139k | For a voice sample that was too long, the error message asked for a transcript that would not help. |
-| [thedotmack/claude-mem #4767](https://github.com/thedotmack/claude-mem/pull/4767) | 124.8k | Asking for help on a command ran that command, which could delete files. |
-| [thedotmack/claude-mem #4879](https://github.com/thedotmack/claude-mem/pull/4879) | 124.8k | With no known working folder, every record sent by the plugin was rejected. |
-| [mrdoob/three.js #34729](https://github.com/mrdoob/three.js/pull/34729) | 123.7k | After some drawings, the image was not cleared and the old content stayed on screen. |
+| [debpalash/VoiceStudio #2174](https://github.com/debpalash/VoiceStudio/pull/2174) | 139.2k | British English was refused for the voice when it was given by name. |
+| [debpalash/VoiceStudio #2444](https://github.com/debpalash/VoiceStudio/pull/2444) | 139.2k | For a voice sample that was too long, the error message asked for a transcript that would not help. |
+| [thedotmack/claude-mem #4767](https://github.com/thedotmack/claude-mem/pull/4767) | 124.9k | Asking for help on a command ran that command, which could delete files. |
+| [thedotmack/claude-mem #4879](https://github.com/thedotmack/claude-mem/pull/4879) | 124.9k | With no known working folder, every record sent by the plugin was rejected. |
+| [mrdoob/three.js #34729](https://github.com/mrdoob/three.js/pull/34729) | 123.8k | After some drawings, the image was not cleared and the old content stayed on screen. |
 | [mui/material-ui #49481](https://github.com/mui/material-ui/pull/49481) | 99.6k | Some theme values were described as numbers although they were text. |
-| [tailwindlabs/tailwindcss #20569](https://github.com/tailwindlabs/tailwindcss/pull/20569) | 99.4k | In Safari’s preview version, fallback styles overrode the chosen styles. |
+| [tailwindlabs/tailwindcss #20569](https://github.com/tailwindlabs/tailwindcss/pull/20569) | 99.5k | In Safari’s preview version, fallback styles overrode the chosen styles. |
 | [KnowifyLab/Understand-Anything #728](https://github.com/KnowifyLab/Understand-Anything/pull/728) | 98.6k | Some links between Python files were missing from the code map. |
-| [OpenMontageInc/OpenMontage #773](https://github.com/OpenMontageInc/OpenMontage/pull/773) | 92.3k | A fade-out on an audio track with no readable duration failed without naming the file. |
-| [rtk-ai/rtk #4356](https://github.com/rtk-ai/rtk/pull/4356) | 92k | The tool had no effect with Vibe because it did not recognise the name used for commands. |
+| [OpenMontageInc/OpenMontage #773](https://github.com/OpenMontageInc/OpenMontage/pull/773) | 92.5k | A fade-out on an audio track with no readable duration failed without naming the file. |
+| [rtk-ai/rtk #4356](https://github.com/rtk-ai/rtk/pull/4356) | 92.1k | The tool had no effect with Vibe because it did not recognise the name used for commands. |
 | [unclecode/crawl4ai #2329](https://github.com/unclecode/crawl4ai/pull/2329) | 89.7k | Two words separated by an empty element ended up joined in the extracted text. |
 | [unclecode/crawl4ai #2339](https://github.com/unclecode/crawl4ai/pull/2339) | 89.7k | Crawling a site could go far beyond the maximum number of pages requested. |
-| [bytedance/deer-flow #7037](https://github.com/bytedance/deer-flow/pull/7037) | 88.4k | Web search result addresses were not checked before reaching the AI agent. |
-| [unslothai/unsloth #12733](https://github.com/unslothai/unsloth/pull/12733) | 86.3k | A network address already in square brackets got them doubled and became invalid. |
-| [unslothai/unsloth #13790](https://github.com/unslothai/unsloth/pull/13790) | 86.3k | After a dropped connection, the image generation was started a second time. |
+| [bytedance/deer-flow #7037](https://github.com/bytedance/deer-flow/pull/7037) | 88.6k | Web search result addresses were not checked before reaching the AI agent. |
+| [unslothai/unsloth #12733](https://github.com/unslothai/unsloth/pull/12733) | 86.5k | A network address already in square brackets got them doubled and became invalid. |
+| [unslothai/unsloth #13790](https://github.com/unslothai/unsloth/pull/13790) | 86.5k | After a dropped connection, the image generation was started a second time. |
 | [ruvnet/ruflo #3571](https://github.com/ruvnet/ruflo/pull/3571) | 85.9k | Data saved under an invalid name could then be neither exported nor deleted. |
 | [ruvnet/ruflo #3636](https://github.com/ruvnet/ruflo/pull/3636) | 85.9k | Links between decision records were never saved because of a refused character. |
 | [headroomlabs-ai/headroom #3944](https://github.com/headroomlabs-ai/headroom/pull/3944) | 82.9k | An error in the request was reported as a server error, which blocked the fallback. |
 | [headroomlabs-ai/headroom #4308](https://github.com/headroomlabs-ai/headroom/pull/4308) | 82.9k | The model list could be requested from the wrong service, which then got a key meant for another. |
 | [headroomlabs-ai/headroom #4445](https://github.com/headroomlabs-ai/headroom/pull/4445) | 82.9k | In some Docker versions, the program’s data did not go to the intended storage volume. |
-| [hindsightai/hindsight #4752](https://github.com/hindsightai/hindsight/pull/4752) | 78.2k | Every request sent to Anthropic failed with a recent version of its library. |
+| [hindsightai/hindsight #4752](https://github.com/hindsightai/hindsight/pull/4752) | 79k | Every request sent to Anthropic failed with a recent version of its library. |
 | [Fission-AI/OpenSpec #2028](https://github.com/Fission-AI/OpenSpec/pull/2028) | 78.2k | The check could not find the reference documents when they had other names. |
 | [Fission-AI/OpenSpec #2052](https://github.com/Fission-AI/OpenSpec/pull/2052) | 78.2k | Archiving was refused when a project folder was a link to another location. |
 | [nestjs/nest #17972](https://github.com/nestjs/nest/pull/17972) | 77.6k | An error sent by the server in its reply also came back as if it came from the client. |
@@ -88,13 +88,13 @@ One agent takes a problem reported in an open source project, writes the fix and
 | [rclone/rclone #10040](https://github.com/rclone/rclone/pull/10040) | 62.1k | Access to a Nextcloud public share was refused unless a setting was added by hand. |
 | [MemPalace/mempalace #2628](https://github.com/MemPalace/mempalace/pull/2628) | 61.2k | The repair could report a healthy database as corrupt, then stop. |
 | [TryGhost/Ghost #31511](https://github.com/TryGhost/Ghost/pull/31511) | 56.1k | A free subscription stayed active after it was removed. |
-| [CherryHQ/cherry-studio #21979](https://github.com/CherryHQ/cherry-studio/pull/21979) | 55k | The remote session was dropped when a slow phone could not keep up. |
+| [CherryHQ/cherry-studio #21979](https://github.com/CherryHQ/cherry-studio/pull/21979) | 55.1k | The remote session was dropped when a slow phone could not keep up. |
 | [expo/expo #51194](https://github.com/expo/expo/pull/51194) | 54.4k | On a screen change, the navigation could still report the previous screen. |
 | [MHSanaei/3x-ui #6736](https://github.com/MHSanaei/3x-ui/pull/6736) | 52.5k | The client list stayed empty until the window was closed and reopened. |
 | [mudler/LocalAI #12766](https://github.com/mudler/LocalAI/pull/12766) | 51.3k | The synthetic voice always spoke English, with no setting to choose another language. |
 | [abhigyanpatwari/GitNexus #3478](https://github.com/abhigyanpatwari/GitNexus/pull/3478) | 49.4k | Code grouping was never interrupted, even after its time limit had passed. |
 | [zhayujie/CowAgent #3357](https://github.com/zhayujie/CowAgent/pull/3357) | 48.7k | In read-only mode, git commands that only read were refused because of their options. |
-| [soxoj/maigret #3198](https://github.com/soxoj/maigret/pull/3198) | 43.1k | The tool reported an account on the CGTrader site for every name searched, existing or not. |
+| [soxoj/maigret #3198](https://github.com/soxoj/maigret/pull/3198) | 43.5k | The tool reported an account on the CGTrader site for every name searched, existing or not. |
 | [gofiber/fiber #4728](https://github.com/gofiber/fiber/pull/4728) | 41.3k | A file access rule did not check the requested address precisely enough. |
 | [umami-software/umami #4648](https://github.com/umami-software/umami/pull/4648) | 41.2k | A single click recorded on a longer page shifted the whole click map. |
 | [google/langextract #577](https://github.com/google/langextract/pull/577) | 40.2k | Converting a document changed the original data, and a second conversion failed. |
@@ -107,17 +107,17 @@ One agent takes a problem reported in an open source project, writes the fix and
 | [dgtlmoon/changedetection.io #4495](https://github.com/dgtlmoon/changedetection.io/pull/4495) | 36.8k | With stock tracking turned off, the error message still talked about stock. |
 | [qdrant/qdrant #10870](https://github.com/qdrant/qdrant/pull/10870) | 36.3k | Adding a new type of data to an indexed collection broke data merges and search. |
 | [qdrant/qdrant #10948](https://github.com/qdrant/qdrant/pull/10948) | 36.3k | An alias could take the name of an existing collection and then received its requests. |
-| [t8y2/dbx #10275](https://github.com/t8y2/dbx/pull/10275) | 35.6k | Column names were not always suggested while typing inside an SQL function. |
+| [t8y2/dbx #10275](https://github.com/t8y2/dbx/pull/10275) | 35.7k | Column names were not always suggested while typing inside an SQL function. |
 | [dream-num/univer #7744](https://github.com/dream-num/univer/pull/7744) | 32.8k | The help card stayed in place and covered the text of a long formula. |
 | [floci-io/floci #5119](https://github.com/floci-io/floci/pull/5119) | 32.8k | An SQL query failed when a parameter name started with a digit. |
 | [floci-io/floci #5120](https://github.com/floci-io/floci/pull/5120) | 32.8k | An oversized database response was accepted, unlike on the real service. |
 | [floci-io/floci #5981](https://github.com/floci-io/floci/pull/5981) | 32.8k | Settings chosen for a database were never applied to it. |
 | [floci-io/floci #6056](https://github.com/floci-io/floci/pull/6056) | 32.8k | A security certificate still in use could be deleted. |
-| [QwenLM/qwen-code #13077](https://github.com/QwenLM/qwen-code/pull/13077) | 31.7k | When the program could not start, it closed without showing any message. |
+| [QwenLM/qwen-code #13077](https://github.com/QwenLM/qwen-code/pull/13077) | 31.8k | When the program could not start, it closed without showing any message. |
 | [vercel/turborepo #14418](https://github.com/vercel/turborepo/pull/14418) | 31.5k | Updating a guidance file replaced a link to another file with a regular file. |
 | [vercel/turborepo #14868](https://github.com/vercel/turborepo/pull/14868) | 31.5k | A list command reported a crash when the program reading its output had closed. |
-| [NVIDIA/SkillSpector #637](https://github.com/NVIDIA/SkillSpector/pull/637) | 31.4k | An alert already accepted came back when the same finding appeared in two files. |
-| [NVIDIA/SkillSpector #774](https://github.com/NVIDIA/SkillSpector/pull/774) | 31.4k | A project’s optional components were not checked by the security scan. |
+| [NVIDIA/SkillSpector #637](https://github.com/NVIDIA/SkillSpector/pull/637) | 31.5k | An alert already accepted came back when the same finding appeared in two files. |
+| [NVIDIA/SkillSpector #774](https://github.com/NVIDIA/SkillSpector/pull/774) | 31.5k | A project’s optional components were not checked by the security scan. |
 | [fyne-io/fyne #6574](https://github.com/fyne-io/fyne/pull/6574) | 28.9k | A tree list showed up flat after its data was reloaded. |
 | [valkey-io/valkey #4941](https://github.com/valkey-io/valkey/pull/4941) | 28.2k | Moving or copying an entry during a save could make the backup file unreadable. |
 | [mihomo-party-org/clash-party #2248](https://github.com/mihomo-party-org/clash-party/pull/2248) | 27.8k | On a slow computer, administrator rights could go unrecognised for the whole session. |
@@ -210,9 +210,9 @@ One agent takes a problem reported in an open source project, writes the fix and
 | [Harry-kp/vortix #361](https://github.com/Harry-kp/vortix/pull/361) | 832 | The help did not mention two keys used to switch panels. |
 | [wainmann/agent-manager #643](https://github.com/wainmann/agent-manager/pull/643) | 752 | A queued message was shown in place of Gemini’s last reply. |
 | [wainmann/agent-manager #644](https://github.com/wainmann/agent-manager/pull/644) | 752 | A message sent while Codex was working was quoted as its reply. |
-| [apmantza/pi-lens #3486](https://github.com/apmantza/pi-lens/pull/3486) | 573 | If a file was edited during the analysis, the result could be about the old version. |
-| [apmantza/pi-lens #3643](https://github.com/apmantza/pi-lens/pull/3643) | 573 | The timing of a file analysis went missing once the history was full. |
-| [apmantza/pi-lens #3997](https://github.com/apmantza/pi-lens/pull/3997) | 573 | A safeguard against deleting a folder let some commands through. |
+| [apmantza/pi-lens #3486](https://github.com/apmantza/pi-lens/pull/3486) | 574 | If a file was edited during the analysis, the result could be about the old version. |
+| [apmantza/pi-lens #3643](https://github.com/apmantza/pi-lens/pull/3643) | 574 | The timing of a file analysis went missing once the history was full. |
+| [apmantza/pi-lens #3997](https://github.com/apmantza/pi-lens/pull/3997) | 574 | A safeguard against deleting a folder let some commands through. |
 | [Cotal-AI/Cotal #2252](https://github.com/Cotal-AI/Cotal/pull/2252) | 439 | A task waiting for a condition failed with an error message in some setups. |
 | [Cotal-AI/Cotal #2657](https://github.com/Cotal-AI/Cotal/pull/2657) | 439 | A command was refused if an extension install was finishing at the same moment. |
 | [Cotal-AI/Cotal #2668](https://github.com/Cotal-AI/Cotal/pull/2668) | 439 | When the dashboard did not start in time, the error message gave no reason. |

@@ -43,31 +43,31 @@ One agent takes a problem reported in an open source project, writes the fix and
 | Project | Stars | What it fixes |
 |---|--:|---|
 | [openclaw/openclaw #161454](https://github.com/openclaw/openclaw/pull/161454) | 397.3k | With several AI agents, the summary before speech failed and the spoken reply was cut short. |
-| [affaan-m/ECC #3267](https://github.com/affaan-m/ECC/pull/3267) | 333.3k | A settings folder chosen by the user was ignored and data went elsewhere. |
-| [affaan-m/ECC #3525](https://github.com/affaan-m/ECC/pull/3525) | 333.3k | An unreadable evaluation gave a 0% score instead of reporting an error. |
-| [nextlevelbuilder/ui-ux-pro-max-skill #526](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/pull/526) | 178.1k | The icon generator damaged some drawings and cut detailed icons off before the end. |
-| [harry0703/MoneyPrinterTurbo #1585](https://github.com/harry0703/MoneyPrinterTurbo/pull/1585) | 151.8k | With no video folder given, the tool still ran the command, which failed. |
-| [debpalash/VoiceStudio #2174](https://github.com/debpalash/VoiceStudio/pull/2174) | 139.5k | British English was refused for the voice when it was given by name. |
-| [debpalash/VoiceStudio #2444](https://github.com/debpalash/VoiceStudio/pull/2444) | 139.5k | For a voice sample that was too long, the error message asked for a transcript that would not help. |
-| [thedotmack/claude-mem #4767](https://github.com/thedotmack/claude-mem/pull/4767) | 124.9k | Asking for help on a command ran that command, which could delete files. |
-| [thedotmack/claude-mem #4879](https://github.com/thedotmack/claude-mem/pull/4879) | 124.9k | With no known working folder, every record sent by the plugin was rejected. |
-| [mrdoob/three.js #34729](https://github.com/mrdoob/three.js/pull/34729) | 123.9k | After some drawings, the image was not cleared and the old content stayed on screen. |
+| [affaan-m/ECC #3267](https://github.com/affaan-m/ECC/pull/3267) | 333.5k | A settings folder chosen by the user was ignored and data went elsewhere. |
+| [affaan-m/ECC #3525](https://github.com/affaan-m/ECC/pull/3525) | 333.5k | An unreadable evaluation gave a 0% score instead of reporting an error. |
+| [nextlevelbuilder/ui-ux-pro-max-skill #526](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/pull/526) | 178.4k | The icon generator damaged some drawings and cut detailed icons off before the end. |
+| [harry0703/MoneyPrinterTurbo #1585](https://github.com/harry0703/MoneyPrinterTurbo/pull/1585) | 151.9k | With no video folder given, the tool still ran the command, which failed. |
+| [debpalash/VoiceStudio #2174](https://github.com/debpalash/VoiceStudio/pull/2174) | 139.7k | British English was refused for the voice when it was given by name. |
+| [debpalash/VoiceStudio #2444](https://github.com/debpalash/VoiceStudio/pull/2444) | 139.7k | For a voice sample that was too long, the error message asked for a transcript that would not help. |
+| [thedotmack/claude-mem #4767](https://github.com/thedotmack/claude-mem/pull/4767) | 125k | Asking for help on a command ran that command, which could delete files. |
+| [thedotmack/claude-mem #4879](https://github.com/thedotmack/claude-mem/pull/4879) | 125k | With no known working folder, every record sent by the plugin was rejected. |
+| [mrdoob/three.js #34729](https://github.com/mrdoob/three.js/pull/34729) | 124k | After some drawings, the image was not cleared and the old content stayed on screen. |
 | [mui/material-ui #49481](https://github.com/mui/material-ui/pull/49481) | 99.6k | Some theme values were described as numbers although they were text. |
 | [tailwindlabs/tailwindcss #20569](https://github.com/tailwindlabs/tailwindcss/pull/20569) | 99.5k | In Safari’s preview version, fallback styles overrode the chosen styles. |
-| [KnowifyLab/Understand-Anything #728](https://github.com/KnowifyLab/Understand-Anything/pull/728) | 98.7k | Some links between Python files were missing from the code map. |
-| [OpenMontageInc/OpenMontage #773](https://github.com/OpenMontageInc/OpenMontage/pull/773) | 92.6k | A fade-out on an audio track with no readable duration failed without naming the file. |
-| [rtk-ai/rtk #4356](https://github.com/rtk-ai/rtk/pull/4356) | 92.2k | The tool had no effect with Vibe because it did not recognise the name used for commands. |
+| [KnowifyLab/Understand-Anything #728](https://github.com/KnowifyLab/Understand-Anything/pull/728) | 98.8k | Some links between Python files were missing from the code map. |
+| [OpenMontageInc/OpenMontage #773](https://github.com/OpenMontageInc/OpenMontage/pull/773) | 92.7k | A fade-out on an audio track with no readable duration failed without naming the file. |
+| [rtk-ai/rtk #4356](https://github.com/rtk-ai/rtk/pull/4356) | 92.3k | The tool had no effect with Vibe because it did not recognise the name used for commands. |
 | [unclecode/crawl4ai #2329](https://github.com/unclecode/crawl4ai/pull/2329) | 89.7k | Two words separated by an empty element ended up joined in the extracted text. |
 | [unclecode/crawl4ai #2339](https://github.com/unclecode/crawl4ai/pull/2339) | 89.7k | Crawling a site could go far beyond the maximum number of pages requested. |
-| [bytedance/deer-flow #7037](https://github.com/bytedance/deer-flow/pull/7037) | 88.7k | Web search result addresses were not checked before reaching the AI agent. |
-| [unslothai/unsloth #12733](https://github.com/unslothai/unsloth/pull/12733) | 86.7k | A network address already in square brackets got them doubled and became invalid. |
-| [unslothai/unsloth #13790](https://github.com/unslothai/unsloth/pull/13790) | 86.7k | After a dropped connection, the image generation was started a second time. |
+| [bytedance/deer-flow #7037](https://github.com/bytedance/deer-flow/pull/7037) | 88.8k | Web search result addresses were not checked before reaching the AI agent. |
+| [unslothai/unsloth #12733](https://github.com/unslothai/unsloth/pull/12733) | 86.9k | A network address already in square brackets got them doubled and became invalid. |
+| [unslothai/unsloth #13790](https://github.com/unslothai/unsloth/pull/13790) | 86.9k | After a dropped connection, the image generation was started a second time. |
 | [ruvnet/ruflo #3571](https://github.com/ruvnet/ruflo/pull/3571) | 86k | Data saved under an invalid name could then be neither exported nor deleted. |
 | [ruvnet/ruflo #3636](https://github.com/ruvnet/ruflo/pull/3636) | 86k | Links between decision records were never saved because of a refused character. |
-| [headroomlabs-ai/headroom #3944](https://github.com/headroomlabs-ai/headroom/pull/3944) | 82.9k | An error in the request was reported as a server error, which blocked the fallback. |
-| [headroomlabs-ai/headroom #4308](https://github.com/headroomlabs-ai/headroom/pull/4308) | 82.9k | The model list could be requested from the wrong service, which then got a key meant for another. |
-| [headroomlabs-ai/headroom #4445](https://github.com/headroomlabs-ai/headroom/pull/4445) | 82.9k | In some Docker versions, the program’s data did not go to the intended storage volume. |
-| [hindsightai/hindsight #4752](https://github.com/hindsightai/hindsight/pull/4752) | 79.1k | Every request sent to Anthropic failed with a recent version of its library. |
+| [headroomlabs-ai/headroom #3944](https://github.com/headroomlabs-ai/headroom/pull/3944) | 83k | An error in the request was reported as a server error, which blocked the fallback. |
+| [headroomlabs-ai/headroom #4308](https://github.com/headroomlabs-ai/headroom/pull/4308) | 83k | The model list could be requested from the wrong service, which then got a key meant for another. |
+| [headroomlabs-ai/headroom #4445](https://github.com/headroomlabs-ai/headroom/pull/4445) | 83k | In some Docker versions, the program’s data did not go to the intended storage volume. |
+| [hindsightai/hindsight #4752](https://github.com/hindsightai/hindsight/pull/4752) | 79.5k | Every request sent to Anthropic failed with a recent version of its library. |
 | [Fission-AI/OpenSpec #2028](https://github.com/Fission-AI/OpenSpec/pull/2028) | 78.2k | The check could not find the reference documents when they had other names. |
 | [Fission-AI/OpenSpec #2052](https://github.com/Fission-AI/OpenSpec/pull/2052) | 78.2k | Archiving was refused when a project folder was a link to another location. |
 | [nestjs/nest #17972](https://github.com/nestjs/nest/pull/17972) | 77.6k | An error sent by the server in its reply also came back as if it came from the client. |
@@ -80,8 +80,8 @@ One agent takes a problem reported in an open source project, writes the fix and
 | [cline/cline #14520](https://github.com/cline/cline/pull/14520) | 72.5k | The weight of images was overestimated, so the conversation could be summarised too early. |
 | [code-yeongyu/oh-my-openagent #9242](https://github.com/code-yeongyu/oh-my-openagent/pull/9242) | 71.7k | Automated test runs used the user’s real memory folder. |
 | [code-yeongyu/oh-my-openagent #9674](https://github.com/code-yeongyu/oh-my-openagent/pull/9674) | 71.7k | A check failed because of old files unrelated to the current test run. |
-| [HKUDS/DeepTutor #1992](https://github.com/HKUDS/DeepTutor/pull/1992) | 70.3k | The identifier sent to the AI service changed mid-conversation, each time the summary was updated. |
-| [HKUDS/DeepTutor #2000](https://github.com/HKUDS/DeepTutor/pull/2000) | 70.3k | The tutor received only the letter of the chosen answer and could misjudge a correct one. |
+| [HKUDS/DeepTutor #1992](https://github.com/HKUDS/DeepTutor/pull/1992) | 70.4k | The identifier sent to the AI service changed mid-conversation, each time the summary was updated. |
+| [HKUDS/DeepTutor #2000](https://github.com/HKUDS/DeepTutor/pull/2000) | 70.4k | The tutor received only the letter of the chosen answer and could misjudge a correct one. |
 | [tw93/Pake #1393](https://github.com/tw93/Pake/pull/1393) | 64.9k | On Linux, the app window showed up with a generic icon in the dock. |
 | [multica-ai/multica #8967](https://github.com/multica-ai/multica/pull/8967) | 62.7k | When the usage limit was reached, people were wrongly told to fix valid credentials. |
 | [multica-ai/multica #9018](https://github.com/multica-ai/multica/pull/9018) | 62.7k | When the automatic clean-up stopped a task, no comment reported its failure. |
@@ -94,7 +94,7 @@ One agent takes a problem reported in an open source project, writes the fix and
 | [mudler/LocalAI #12766](https://github.com/mudler/LocalAI/pull/12766) | 51.3k | The synthetic voice always spoke English, with no setting to choose another language. |
 | [abhigyanpatwari/GitNexus #3478](https://github.com/abhigyanpatwari/GitNexus/pull/3478) | 49.4k | Code grouping was never interrupted, even after its time limit had passed. |
 | [zhayujie/CowAgent #3357](https://github.com/zhayujie/CowAgent/pull/3357) | 48.7k | In read-only mode, git commands that only read were refused because of their options. |
-| [soxoj/maigret #3198](https://github.com/soxoj/maigret/pull/3198) | 43.9k | The tool reported an account on the CGTrader site for every name searched, existing or not. |
+| [soxoj/maigret #3198](https://github.com/soxoj/maigret/pull/3198) | 44.3k | The tool reported an account on the CGTrader site for every name searched, existing or not. |
 | [gofiber/fiber #4728](https://github.com/gofiber/fiber/pull/4728) | 41.3k | A file access rule did not check the requested address precisely enough. |
 | [umami-software/umami #4648](https://github.com/umami-software/umami/pull/4648) | 41.2k | A single click recorded on a longer page shifted the whole click map. |
 | [google/langextract #577](https://github.com/google/langextract/pull/577) | 40.2k | Converting a document changed the original data, and a second conversion failed. |
@@ -114,8 +114,8 @@ One agent takes a problem reported in an open source project, writes the fix and
 | [floci-io/floci #5981](https://github.com/floci-io/floci/pull/5981) | 32.8k | Settings chosen for a database were never applied to it. |
 | [floci-io/floci #6056](https://github.com/floci-io/floci/pull/6056) | 32.8k | A security certificate still in use could be deleted. |
 | [QwenLM/qwen-code #13077](https://github.com/QwenLM/qwen-code/pull/13077) | 31.8k | When the program could not start, it closed without showing any message. |
-| [NVIDIA/SkillSpector #637](https://github.com/NVIDIA/SkillSpector/pull/637) | 31.5k | An alert already accepted came back when the same finding appeared in two files. |
-| [NVIDIA/SkillSpector #774](https://github.com/NVIDIA/SkillSpector/pull/774) | 31.5k | A project’s optional components were not checked by the security scan. |
+| [NVIDIA/SkillSpector #637](https://github.com/NVIDIA/SkillSpector/pull/637) | 31.6k | An alert already accepted came back when the same finding appeared in two files. |
+| [NVIDIA/SkillSpector #774](https://github.com/NVIDIA/SkillSpector/pull/774) | 31.6k | A project’s optional components were not checked by the security scan. |
 | [vercel/turborepo #14418](https://github.com/vercel/turborepo/pull/14418) | 31.5k | Updating a guidance file replaced a link to another file with a regular file. |
 | [vercel/turborepo #14868](https://github.com/vercel/turborepo/pull/14868) | 31.5k | A list command reported a crash when the program reading its output had closed. |
 | [fyne-io/fyne #6574](https://github.com/fyne-io/fyne/pull/6574) | 28.9k | A tree list showed up flat after its data was reloaded. |
@@ -126,7 +126,7 @@ One agent takes a problem reported in an open source project, writes the fix and
 | [eosphoros-ai/DB-GPT #3264](https://github.com/eosphoros-ai/DB-GPT/pull/3264) | 20.5k | Two access points used to approve actions did not require the configured access key. |
 | [gfx-rs/wgpu #10458](https://github.com/gfx-rs/wgpu/pull/10458) | 19k | Invalid graphics code crashed the program instead of giving an error message. |
 | [Automattic/harper #4450](https://github.com/Automattic/harper/pull/4450) | 18.8k | The grammar checker wrongly flagged ¥380 and suggested separating the sign from the amount. |
-| [opensandbox-group/OpenSandbox #2082](https://github.com/opensandbox-group/OpenSandbox/pull/2082) | 18.7k | Renewing an environment that was already paused made it fail. |
+| [opensandbox-group/OpenSandbox #2082](https://github.com/opensandbox-group/OpenSandbox/pull/2082) | 18.8k | Renewing an environment that was already paused made it fail. |
 | [langchain-ai/openwiki #914](https://github.com/langchain-ai/openwiki/pull/914) | 18.5k | An old section stayed in the file and the new one was added as a duplicate. |
 | [langchain-ai/openwiki #986](https://github.com/langchain-ai/openwiki/pull/986) | 18.5k | Links pointing to specific lines of a file were wrongly reported as broken. |
 | [dagster-io/dagster #34245](https://github.com/dagster-io/dagster/pull/34245) | 16.6k | Two test selection modes gave an error instead of working. |
@@ -136,18 +136,18 @@ One agent takes a problem reported in an open source project, writes the fix and
 | [semantica-agi/semantica #1844](https://github.com/semantica-agi/semantica/pull/1844) | 15.2k | A ranking calculation redid the same preparation work for every point of the graph. |
 | [semantica-agi/semantica #1847](https://github.com/semantica-agi/semantica/pull/1847) | 15.2k | After an update, saving could still write the old data. |
 | [open-gsd/gsd-core #5030](https://github.com/open-gsd/gsd-core/pull/5030) | 12.8k | If the given folder could not be found, the tool wrongly concluded that the plan covered nothing. |
-| [maplibre/maplibre-gl-js #8553](https://github.com/maplibre/maplibre-gl-js/pull/8553) | 12.5k | On the globe, framing an area with margins that were too large raised an error. |
-| [maplibre/maplibre-gl-js #8554](https://github.com/maplibre/maplibre-gl-js/pull/8554) | 12.5k | Relief colours were wrong with certain elevation data settings. |
-| [MakazhanAlpamys/Soup #1256](https://github.com/MakazhanAlpamys/Soup/pull/1256) | 11.5k | Some shrunk AI models could not be saved and the command failed. |
-| [MakazhanAlpamys/Soup #1377](https://github.com/MakazhanAlpamys/Soup/pull/1377) | 11.5k | In a narrow window, a test could pass although the warning it should catch was displayed. |
-| [MakazhanAlpamys/Soup #1382](https://github.com/MakazhanAlpamys/Soup/pull/1382) | 11.5k | Performance results could name a code version other than the one actually run. |
-| [MakazhanAlpamys/Soup #1454](https://github.com/MakazhanAlpamys/Soup/pull/1454) | 11.5k | A failure during the operation lost the previous file. |
-| [MakazhanAlpamys/Soup #1456](https://github.com/MakazhanAlpamys/Soup/pull/1456) | 11.5k | An option allowing code shipped with a model was accepted but had no effect. |
-| [MakazhanAlpamys/Soup #1460](https://github.com/MakazhanAlpamys/Soup/pull/1460) | 11.5k | In three commands, the choice of the processor was ignored in favour of the graphics card. |
-| [MakazhanAlpamys/Soup #1473](https://github.com/MakazhanAlpamys/Soup/pull/1473) | 11.5k | The automatic setup turned on an option incompatible with some compressed models. |
-| [MakazhanAlpamys/Soup #1479](https://github.com/MakazhanAlpamys/Soup/pull/1479) | 11.5k | The model server ignored the requested processor and accepted unknown values. |
-| [MakazhanAlpamys/Soup #1709](https://github.com/MakazhanAlpamys/Soup/pull/1709) | 11.5k | The disk space shown described a copy to be created, not the one already there. |
-| [MakazhanAlpamys/Soup #2063](https://github.com/MakazhanAlpamys/Soup/pull/2063) | 11.5k | Valid adapter files were reported as corrupt because of their number format. |
+| [maplibre/maplibre-gl-js #8553](https://github.com/maplibre/maplibre-gl-js/pull/8553) | 12.6k | On the globe, framing an area with margins that were too large raised an error. |
+| [maplibre/maplibre-gl-js #8554](https://github.com/maplibre/maplibre-gl-js/pull/8554) | 12.6k | Relief colours were wrong with certain elevation data settings. |
+| [MakazhanAlpamys/Soup #1256](https://github.com/MakazhanAlpamys/Soup/pull/1256) | 11.6k | Some shrunk AI models could not be saved and the command failed. |
+| [MakazhanAlpamys/Soup #1377](https://github.com/MakazhanAlpamys/Soup/pull/1377) | 11.6k | In a narrow window, a test could pass although the warning it should catch was displayed. |
+| [MakazhanAlpamys/Soup #1382](https://github.com/MakazhanAlpamys/Soup/pull/1382) | 11.6k | Performance results could name a code version other than the one actually run. |
+| [MakazhanAlpamys/Soup #1454](https://github.com/MakazhanAlpamys/Soup/pull/1454) | 11.6k | A failure during the operation lost the previous file. |
+| [MakazhanAlpamys/Soup #1456](https://github.com/MakazhanAlpamys/Soup/pull/1456) | 11.6k | An option allowing code shipped with a model was accepted but had no effect. |
+| [MakazhanAlpamys/Soup #1460](https://github.com/MakazhanAlpamys/Soup/pull/1460) | 11.6k | In three commands, the choice of the processor was ignored in favour of the graphics card. |
+| [MakazhanAlpamys/Soup #1473](https://github.com/MakazhanAlpamys/Soup/pull/1473) | 11.6k | The automatic setup turned on an option incompatible with some compressed models. |
+| [MakazhanAlpamys/Soup #1479](https://github.com/MakazhanAlpamys/Soup/pull/1479) | 11.6k | The model server ignored the requested processor and accepted unknown values. |
+| [MakazhanAlpamys/Soup #1709](https://github.com/MakazhanAlpamys/Soup/pull/1709) | 11.6k | The disk space shown described a copy to be created, not the one already there. |
+| [MakazhanAlpamys/Soup #2063](https://github.com/MakazhanAlpamys/Soup/pull/2063) | 11.6k | Valid adapter files were reported as corrupt because of their number format. |
 | [Tencent/BrowserSkill #283](https://github.com/Tencent/BrowserSkill/pull/283) | 11.3k | After the plugin was reloaded, the browser tools could stay unavailable. |
 | [alvinunreal/oh-my-opencode-slim #1369](https://github.com/alvinunreal/oh-my-opencode-slim/pull/1369) | 10.7k | After a restart, outdated text could be sent instead of the current text. |
 | [alvinunreal/oh-my-opencode-slim #1458](https://github.com/alvinunreal/oh-my-opencode-slim/pull/1458) | 10.7k | When the conversation was shortened, every saved copy of the task board could be deleted. |
